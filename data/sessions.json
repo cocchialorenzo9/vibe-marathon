@@ -1,6 +1,6 @@
 {
   "source": "intervals.icu",
-  "syncedAt": "2026-11-27T21:46:28+01:00",
+  "syncedAt": "2026-11-28T21:46:41+01:00",
   "days": [
     {
       "date": "2026-10-12",
@@ -1506,6 +1506,16 @@
         "Km 1-10 averaged 6:00 /km at 141 bpm and km 11-20 6:03 /km at 145: the same pace that kept you under 140 last Sunday cost 3-5 bpm more after a night on the bus. On a short-sleep morning start at 6:15 /km and let HR, not pace, set the speed.",
         "Km 15 at 164 bpm is just under LT (165), deep in the 155-LT band, in the middle of an easy long run. If that was a climb, walk it: the plan's hard ceiling applies to long runs too.",
         "This was fuel test D (diluted honey): log the upper-GI and lower-GI scores (0-10), any stops (km 16 took 8:18), whether you could still drink in the last 20 min, the temperature and the night bus in the journal, to compare with tests A-C."
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "status": "rest",
+      "headline": "Rest day in Padua",
+      "summary": "Planned full rest day in Padua, the day after the 24.9 km long run. Nothing recorded in Intervals.icu.",
+      "learn": [
+        "Yesterday's long run averaged 143 bpm with 13 of the first 20 km over the 140 cap after the night bus: use tomorrow's second rest day to catch up on sleep before Monday's easy swim.",
+        "The LT field test is Tue Dec 1: two rest days and an easy swim before it give the cleanest check of LT (currently 165 bpm) since the illness."
       ]
     }
   ]
