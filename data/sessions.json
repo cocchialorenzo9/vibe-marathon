@@ -1,6 +1,6 @@
 {
   "source": "intervals.icu",
-  "syncedAt": "2026-11-28T21:46:41+01:00",
+  "syncedAt": "2026-11-29T21:47:00+01:00",
   "days": [
     {
       "date": "2026-10-12",
@@ -1516,6 +1516,16 @@
       "learn": [
         "Yesterday's long run averaged 143 bpm with 13 of the first 20 km over the 140 cap after the night bus: use tomorrow's second rest day to catch up on sleep before Monday's easy swim.",
         "The LT field test is Tue Dec 1: two rest days and an easy swim before it give the cleanest check of LT (currently 165 bpm) since the illness."
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "status": "rest",
+      "headline": "Second rest day in Padua",
+      "summary": "Planned full rest day in Padua, the second in a row after Friday's 24.9 km long run. Nothing recorded in Intervals.icu.",
+      "learn": [
+        "Monday is an easy 30-40 min swim at RPE 3, not a run: keep it relaxed so the legs stay fresh for Tuesday.",
+        "Tue Dec 1 is the LT field test after two rest days: it will show whether LT is still 165 bpm and reset the HR bands and threshold pace after the illness."
       ]
     }
   ]
