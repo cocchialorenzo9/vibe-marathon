@@ -1,6 +1,6 @@
 {
   "source": "intervals.icu",
-  "syncedAt": "2026-11-29T21:47:00+01:00",
+  "syncedAt": "2026-12-01T21:50:00+01:00",
   "days": [
     {
       "date": "2026-10-12",
@@ -1526,6 +1526,47 @@
       "learn": [
         "Monday is an easy 30-40 min swim at RPE 3, not a run: keep it relaxed so the legs stay fresh for Tuesday.",
         "Tue Dec 1 is the LT field test after two rest days: it will show whether LT is still 165 bpm and reset the HR bands and threshold pace after the illness."
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "status": "none",
+      "headline": "Easy swim not recorded",
+      "summary": "Planned an easy 30-40 min pool session (about 1.5-2 km, RPE 3) in place of a run. Nothing is in Intervals.icu for the day; it can be added if done off-watch.",
+      "learn": [
+        "The swim was meant to keep the legs fresh for Tuesday's LT test after two rest days; with Nov 28-29 fully rested, skipping it costs little."
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "status": "done",
+      "headline": "LT field test: HR in the final 20 min near 171, above the 165 LT",
+      "summary": "Planned a 15 min warm-up, 3 strides, a 30-min all-out TT and a 10 min cool-down, about 11 km. Done in the evening: 11.76 km in 59:09, average 157 bpm. After a 3 km warm-up (135-146 bpm), km 4 was 4:35 /km at 158 and km 5-10 ran 4:06-4:44 /km (about 4:20 average) at 169-173 bpm, then a 6:27 /km cool-down km. The S1 strength isn't in Intervals.icu; it can be added if done off-watch.",
+      "activity": {
+        "intervalsId": "i217064786",
+        "sport": "Run",
+        "distanceKm": 11.76,
+        "movingSec": 3549,
+        "avgHr": 157,
+        "maxHr": 176,
+        "laps": [
+          { "km": 1.0, "sec": 317, "hr": 135 },
+          { "km": 1.0, "sec": 333, "hr": 146 },
+          { "km": 1.0, "sec": 326, "hr": 143 },
+          { "km": 1.0, "sec": 275, "hr": 158 },
+          { "km": 1.0, "sec": 253, "hr": 173 },
+          { "km": 1.0, "sec": 261, "hr": 172 },
+          { "km": 1.0, "sec": 261, "hr": 172 },
+          { "km": 1.0, "sec": 284, "hr": 170 },
+          { "km": 1.0, "sec": 267, "hr": 169 },
+          { "km": 1.0, "sec": 246, "hr": 173 },
+          { "km": 1.0, "sec": 387, "hr": 154 },
+          { "km": 0.764, "sec": 341, "hr": 136 }
+        ]
+      },
+      "learn": [
+        "The last 20 min of the TT averaged about 171 bpm (km 6-10 at 169-173, max 176), 6 bpm above the current LT of 165: if that holds up, update LT in data/athlete.json before Thursday so the HR bands and the 95-99% threshold range move up too.",
+        "Pace held steady through the effort (km 5-10 at 4:06-4:44 /km, fastest in km 10 at 4:06), so the 4:20 /km average is a fair read of threshold pace for the new plan."
       ]
     }
   ]
