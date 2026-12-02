@@ -1,14 +1,32 @@
 {
   "lthr": {
-    "bpm": 165,
-    "source": "Amazfit T-Rex 3 watch estimate",
-    "asOf": "2026-10-19"
+    "bpm": 171,
+    "source": "30-min field test 2026-12-01 (last 20 min avg 171 bpm)",
+    "asOf": "2026-12-01"
   },
-  "hrBandCutoffs": [130, 140, 155],
+  "thresholdPace": {
+    "minPerKm": "4:30",
+    "source": "30-min field test 2026-12-01, last 20 min, grade-adjusted ~4:31 (4:28 raw)",
+    "asOf": "2026-12-01"
+  },
+  "hrBandCutoffs": [
+    130,
+    140,
+    155
+  ],
   "effortZonesPctLt": {
-    "recovery": [65, 75],
-    "easy": [75, 85],
-    "threshold": [95, 100]
+    "recovery": [
+      65,
+      75
+    ],
+    "easy": [
+      75,
+      85
+    ],
+    "threshold": [
+      95,
+      100
+    ]
   },
   "intervalsIcu": {
     "athleteId": "i759867"

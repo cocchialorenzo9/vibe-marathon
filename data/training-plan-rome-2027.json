@@ -809,7 +809,7 @@
           "training": {
             "type": "tempo",
             "title": "Lactate-threshold run (5 km at LT)",
-            "workout": "Warmup\n- 3km 60-85% LTHR\n\nThreshold\n- 5km 95-99% LTHR\n\nCooldown\n- 5km 60-85% LTHR\n\nThreshold pace ~4:00-4:10/km until the Dec 1 test resets it; never above 100% LTHR. Pfitzinger-style tempo: steady, not a race; if HR passes 99.5% LTHR, ease 5-10 s/km.\n\nHOME STRENGTH S1, foundation (~35 min, after the run): Bulgarian split squat 3x10/leg, single-leg Romanian deadlift 3x10/leg, single-leg calf raise off a step 3x12/leg straight knee + 2x12 bent knee, single-leg glute bridge 3x12/leg, side plank 3x30 s/side. Start with bodyweight; add a loaded backpack once 12 reps feel easy.",
+            "workout": "Warmup\n- 3km 60-85% LTHR\n\nThreshold\n- 5km 95-99% LTHR\n\nCooldown\n- 5km 60-85% LTHR\n\nThreshold pace ~4:30/km (Dec 1 field test; retest in 3-4 weeks); never above 100% LTHR. Pfitzinger-style tempo: steady, not a race; if HR passes 99.5% LTHR, ease 5-10 s/km.\n\nHOME STRENGTH S1, foundation (~35 min, after the run): Bulgarian split squat 3x10/leg, single-leg Romanian deadlift 3x10/leg, single-leg calf raise off a step 3x12/leg straight knee + 2x12 bent knee, single-leg glute bridge 3x12/leg, side plank 3x30 s/side. Start with bodyweight; add a loaded backpack once 12 reps feel easy.",
             "estKm": 13
           },
           "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
@@ -1477,7 +1477,7 @@
           "training": {
             "type": "tempo",
             "title": "Lactate-threshold run (7 km at LT)",
-            "workout": "Warmup\n- 3km 60-85% LTHR\n\nThreshold\n- 7km 95-99% LTHR\n\nCooldown\n- 5km 60-85% LTHR\n\nThreshold pace ~4:00-4:10/km until the Dec 1 test resets it; never above 100% LTHR. Pfitzinger-style tempo: steady, not a race; if HR passes 99.5% LTHR, ease 5-10 s/km.\n\nHOME STRENGTH S2, plyo + core (~30 min): pogo hops 4x20, alternate-leg bounds 4x6/leg, split-squat jumps 3x6/leg, lateral line hops 3x10, dead bug 3x12, side plank 3x45 s/side. ~100 contacts, full recovery between sets.",
+            "workout": "Warmup\n- 3km 60-85% LTHR\n\nThreshold\n- 7km 95-99% LTHR\n\nCooldown\n- 5km 60-85% LTHR\n\nThreshold pace ~4:30/km (Dec 1 field test; retest in 3-4 weeks); never above 100% LTHR. Pfitzinger-style tempo: steady, not a race; if HR passes 99.5% LTHR, ease 5-10 s/km.\n\nHOME STRENGTH S2, plyo + core (~30 min): pogo hops 4x20, alternate-leg bounds 4x6/leg, split-squat jumps 3x6/leg, lateral line hops 3x10, dead bug 3x12, side plank 3x45 s/side. ~100 contacts, full recovery between sets.",
             "estKm": 15
           },
           "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
@@ -1751,7 +1751,7 @@
           "training": {
             "type": "tempo",
             "title": "Lactate-threshold run (8 km at LT)",
-            "workout": "Warmup\n- 3km 60-85% LTHR\n\nThreshold\n- 8km 95-99% LTHR\n\nCooldown\n- 5km 60-85% LTHR\n\nThreshold pace ~4:00-4:10/km until the Dec 1 test resets it; never above 100% LTHR. Pfitzinger-style tempo: steady, not a race; if HR passes 99.5% LTHR, ease 5-10 s/km.\n\nHOME STRENGTH S1, max strength (~40 min, after the run): Bulgarian split squat 4x5-6/leg, single-leg Romanian deadlift 4x6/leg, single-leg calf raise 4x6-8/leg straight knee + 3x8 bent knee, single-leg hip thrust 3x8/leg, Copenhagen plank 3x20-30 s/side. Load (backpack or dumbbells) so the last rep is hard but clean; 3 s lowering, 2 min rest; add load when every set hits the top of the range.",
+            "workout": "Warmup\n- 3km 60-85% LTHR\n\nThreshold\n- 8km 95-99% LTHR\n\nCooldown\n- 5km 60-85% LTHR\n\nThreshold pace ~4:30/km (Dec 1 field test; retest in 3-4 weeks); never above 100% LTHR. Pfitzinger-style tempo: steady, not a race; if HR passes 99.5% LTHR, ease 5-10 s/km.\n\nHOME STRENGTH S1, max strength (~40 min, after the run): Bulgarian split squat 4x5-6/leg, single-leg Romanian deadlift 4x6/leg, single-leg calf raise 4x6-8/leg straight knee + 3x8 bent knee, single-leg hip thrust 3x8/leg, Copenhagen plank 3x20-30 s/side. Load (backpack or dumbbells) so the last rep is hard but clean; 3 s lowering, 2 min rest; add load when every set hits the top of the range.",
             "estKm": 16
           },
           "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
@@ -1928,7 +1928,7 @@
           "training": {
             "type": "tempo",
             "title": "Lactate-threshold run (8 km at LT)",
-            "workout": "Warmup\n- 3km 60-85% LTHR\n\nThreshold\n- 8km 95-99% LTHR\n\nCooldown\n- 5km 60-85% LTHR\n\nThreshold pace ~4:00-4:10/km until the Dec 1 test resets it; never above 100% LTHR. Pfitzinger-style tempo: steady, not a race; if HR passes 99.5% LTHR, ease 5-10 s/km.\n\nHOME STRENGTH S1, max strength (~40 min, after the run): Bulgarian split squat 4x5-6/leg, single-leg Romanian deadlift 4x6/leg, single-leg calf raise 4x6-8/leg straight knee + 3x8 bent knee, single-leg hip thrust 3x8/leg, Copenhagen plank 3x20-30 s/side. Load (backpack or dumbbells) so the last rep is hard but clean; 3 s lowering, 2 min rest; add load when every set hits the top of the range.",
+            "workout": "Warmup\n- 3km 60-85% LTHR\n\nThreshold\n- 8km 95-99% LTHR\n\nCooldown\n- 5km 60-85% LTHR\n\nThreshold pace ~4:30/km (Dec 1 field test; retest in 3-4 weeks); never above 100% LTHR. Pfitzinger-style tempo: steady, not a race; if HR passes 99.5% LTHR, ease 5-10 s/km.\n\nHOME STRENGTH S1, max strength (~40 min, after the run): Bulgarian split squat 4x5-6/leg, single-leg Romanian deadlift 4x6/leg, single-leg calf raise 4x6-8/leg straight knee + 3x8 bent knee, single-leg hip thrust 3x8/leg, Copenhagen plank 3x20-30 s/side. Load (backpack or dumbbells) so the last rep is hard but clean; 3 s lowering, 2 min rest; add load when every set hits the top of the range.",
             "estKm": 16
           },
           "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
@@ -2065,7 +2065,7 @@
           "training": {
             "type": "tempo",
             "title": "Lactate-threshold run (9 km at LT)",
-            "workout": "Warmup\n- 3km 60-85% LTHR\n\nThreshold\n- 9km 95-99% LTHR\n\nCooldown\n- 5km 60-85% LTHR\n\nThreshold pace ~4:00-4:10/km until the Dec 1 test resets it; never above 100% LTHR. Pfitzinger-style tempo: steady, not a race; if HR passes 99.5% LTHR, ease 5-10 s/km.\n\nHOME STRENGTH S1, max strength (~40 min, after the run): Bulgarian split squat 4x5-6/leg, single-leg Romanian deadlift 4x6/leg, single-leg calf raise 4x6-8/leg straight knee + 3x8 bent knee, single-leg hip thrust 3x8/leg, Copenhagen plank 3x20-30 s/side. Load (backpack or dumbbells) so the last rep is hard but clean; 3 s lowering, 2 min rest; add load when every set hits the top of the range.",
+            "workout": "Warmup\n- 3km 60-85% LTHR\n\nThreshold\n- 9km 95-99% LTHR\n\nCooldown\n- 5km 60-85% LTHR\n\nThreshold pace ~4:30/km (Dec 1 field test; retest in 3-4 weeks); never above 100% LTHR. Pfitzinger-style tempo: steady, not a race; if HR passes 99.5% LTHR, ease 5-10 s/km.\n\nHOME STRENGTH S1, max strength (~40 min, after the run): Bulgarian split squat 4x5-6/leg, single-leg Romanian deadlift 4x6/leg, single-leg calf raise 4x6-8/leg straight knee + 3x8 bent knee, single-leg hip thrust 3x8/leg, Copenhagen plank 3x20-30 s/side. Load (backpack or dumbbells) so the last rep is hard but clean; 3 s lowering, 2 min rest; add load when every set hits the top of the range.",
             "estKm": 17
           },
           "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
@@ -2262,7 +2262,7 @@
           "training": {
             "type": "tempo",
             "title": "Lactate-threshold run (6 km at LT)",
-            "workout": "Warmup\n- 3km 60-85% LTHR\n\nThreshold\n- 6km 95-99% LTHR\n\nCooldown\n- 5km 60-85% LTHR\n\nThreshold pace ~4:00-4:10/km until the Dec 1 test resets it; never above 100% LTHR. Pfitzinger-style tempo: steady, not a race; if HR passes 99.5% LTHR, ease 5-10 s/km.",
+            "workout": "Warmup\n- 3km 60-85% LTHR\n\nThreshold\n- 6km 95-99% LTHR\n\nCooldown\n- 5km 60-85% LTHR\n\nThreshold pace ~4:30/km (Dec 1 field test; retest in 3-4 weeks); never above 100% LTHR. Pfitzinger-style tempo: steady, not a race; if HR passes 99.5% LTHR, ease 5-10 s/km.",
             "estKm": 14
           },
           "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
@@ -2379,7 +2379,7 @@
           "training": {
             "type": "tempo",
             "title": "Lactate-threshold run (7 km at LT)",
-            "workout": "Warmup\n- 3km 60-85% LTHR\n\nThreshold\n- 7km 95-99% LTHR\n\nCooldown\n- 6km 60-85% LTHR\n\nThreshold pace ~4:00-4:10/km until the Dec 1 test resets it; never above 100% LTHR. Pfitzinger-style tempo: steady, not a race; if HR passes 99.5% LTHR, ease 5-10 s/km.\n\nHOME STRENGTH S1, max strength (~40 min, after the run): Bulgarian split squat 4x5-6/leg, single-leg Romanian deadlift 4x6/leg, single-leg calf raise 4x6-8/leg straight knee + 3x8 bent knee, single-leg hip thrust 3x8/leg, Copenhagen plank 3x20-30 s/side. Load (backpack or dumbbells) so the last rep is hard but clean; 3 s lowering, 2 min rest; add load when every set hits the top of the range.",
+            "workout": "Warmup\n- 3km 60-85% LTHR\n\nThreshold\n- 7km 95-99% LTHR\n\nCooldown\n- 6km 60-85% LTHR\n\nThreshold pace ~4:30/km (Dec 1 field test; retest in 3-4 weeks); never above 100% LTHR. Pfitzinger-style tempo: steady, not a race; if HR passes 99.5% LTHR, ease 5-10 s/km.\n\nHOME STRENGTH S1, max strength (~40 min, after the run): Bulgarian split squat 4x5-6/leg, single-leg Romanian deadlift 4x6/leg, single-leg calf raise 4x6-8/leg straight knee + 3x8 bent knee, single-leg hip thrust 3x8/leg, Copenhagen plank 3x20-30 s/side. Load (backpack or dumbbells) so the last rep is hard but clean; 3 s lowering, 2 min rest; add load when every set hits the top of the range.",
             "estKm": 16
           },
           "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
@@ -2693,7 +2693,7 @@
           "training": {
             "type": "tempo",
             "title": "Lactate-threshold run (8 km at LT)",
-            "workout": "Warmup\n- 3km 60-85% LTHR\n\nThreshold\n- 8km 95-99% LTHR\n\nCooldown\n- 6km 60-85% LTHR\n\nThreshold pace ~4:00-4:10/km until the Dec 1 test resets it; never above 100% LTHR. Pfitzinger-style tempo: steady, not a race; if HR passes 99.5% LTHR, ease 5-10 s/km.\n\nHOME STRENGTH S1, maintain (~30 min, after the run): Bulgarian split squat 3x4-5/leg heavy, single-leg Romanian deadlift 3x5/leg, single-leg calf raise 3x6/leg heavy. Lower slowly, lift fast; 3 min rest.",
+            "workout": "Warmup\n- 3km 60-85% LTHR\n\nThreshold\n- 8km 95-99% LTHR\n\nCooldown\n- 6km 60-85% LTHR\n\nThreshold pace ~4:30/km (Dec 1 field test; retest in 3-4 weeks); never above 100% LTHR. Pfitzinger-style tempo: steady, not a race; if HR passes 99.5% LTHR, ease 5-10 s/km.\n\nHOME STRENGTH S1, maintain (~30 min, after the run): Bulgarian split squat 3x4-5/leg heavy, single-leg Romanian deadlift 3x5/leg, single-leg calf raise 3x6/leg heavy. Lower slowly, lift fast; 3 min rest.",
             "estKm": 17
           },
           "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
@@ -3047,7 +3047,7 @@
           "training": {
             "type": "tempo",
             "title": "Lactate-threshold run (6 km at LT)",
-            "workout": "Warmup\n- 3km 60-85% LTHR\n\nThreshold\n- 6km 95-99% LTHR\n\nCooldown\n- 6km 60-85% LTHR\n\nThreshold pace ~4:00-4:10/km until the Dec 1 test resets it; never above 100% LTHR. Pfitzinger-style tempo: steady, not a race; if HR passes 99.5% LTHR, ease 5-10 s/km.",
+            "workout": "Warmup\n- 3km 60-85% LTHR\n\nThreshold\n- 6km 95-99% LTHR\n\nCooldown\n- 6km 60-85% LTHR\n\nThreshold pace ~4:30/km (Dec 1 field test; retest in 3-4 weeks); never above 100% LTHR. Pfitzinger-style tempo: steady, not a race; if HR passes 99.5% LTHR, ease 5-10 s/km.",
             "estKm": 15
           },
           "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
