@@ -1,6 +1,6 @@
 {
   "source": "intervals.icu",
-  "syncedAt": "2026-12-01T21:50:00+01:00",
+  "syncedAt": "2026-12-02T21:50:00+01:00",
   "days": [
     {
       "date": "2026-10-12",
@@ -1567,6 +1567,37 @@
       "learn": [
         "The last 20 min of the TT averaged about 171 bpm (km 6-10 at 169-173, max 176), 6 bpm above the current LT of 165: if that holds up, update LT in data/athlete.json before Thursday so the HR bands and the 95-99% threshold range move up too.",
         "Pace held steady through the effort (km 5-10 at 4:06-4:44 /km, fastest in km 10 at 4:06), so the 4:20 /km average is a fair read of threshold pace for the new plan."
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "status": "done",
+      "headline": "Recovery run held under the cap",
+      "summary": "Planned 9 km at 60-79% LTHR (cap 135 bpm at the new LT of 171), stop by 65 min. Done in the morning: 9.33 km in 59:33 at about 6:23 /km, average 126 bpm, max 139. Every full km lap sat at 122-130 bpm, so the whole run stayed in the <130 band, well inside the cap.",
+      "activity": {
+        "intervalsId": "i217243787",
+        "sport": "Run",
+        "distanceKm": 9.33,
+        "movingSec": 3573,
+        "avgHr": 126,
+        "maxHr": 139,
+        "laps": [
+          { "km": 1.0, "sec": 385, "hr": 124 },
+          { "km": 1.0, "sec": 383, "hr": 122 },
+          { "km": 1.0, "sec": 389, "hr": 129 },
+          { "km": 1.0, "sec": 375, "hr": 127 },
+          { "km": 1.0, "sec": 376, "hr": 126 },
+          { "km": 1.0, "sec": 385, "hr": 129 },
+          { "km": 1.0, "sec": 386, "hr": 130 },
+          { "km": 1.0, "sec": 380, "hr": 126 },
+          { "km": 1.0, "sec": 383, "hr": 124 },
+          { "km": 0.325, "sec": 133, "hr": 122 }
+        ]
+      },
+      "learn": [
+        "All nine full km lapped at 122-130 bpm (6:15-6:29 /km), under the 135 bpm cap with room to spare: the day after the LT test the legs stayed easy, which is the point of this run.",
+        "The max of 139 came with no lap above 130, so it was a brief spike, not drift: nothing to fix.",
+        "Pace is steady at about 6:20 /km for 9.3 km in 59 min, inside the 65 min stop-by: a useful reference for what <130 bpm costs right now."
       ]
     }
   ]
