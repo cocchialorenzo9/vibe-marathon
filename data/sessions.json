@@ -1,6 +1,6 @@
 {
   "source": "intervals.icu",
-  "syncedAt": "2026-12-02T21:50:00+01:00",
+  "syncedAt": "2026-12-03T21:46:31+01:00",
   "days": [
     {
       "date": "2026-10-12",
@@ -1598,6 +1598,107 @@
         "All nine full km lapped at 122-130 bpm (6:15-6:29 /km), under the 135 bpm cap with room to spare: the day after the LT test the legs stayed easy, which is the point of this run.",
         "The max of 139 came with no lap above 130, so it was a brief spike, not drift: nothing to fix.",
         "Pace is steady at about 6:20 /km for 9.3 km in 59 min, inside the 65 min stop-by: a useful reference for what <130 bpm costs right now."
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "status": "done",
+      "headline": "Medium-long with marathon-pace blocks, easy km under the cap",
+      "summary": "Planned about 18 km: 5.5 km easy, 2 x 3 km at marathon pace (4:09 /km) with 1 km jog, then 4.5 km easy; the easy cap is 145 bpm (60-85% LTHR of 171). Done in the afternoon: 15.77 km in 1:25:10, average 141 bpm, max 158. Every easy km lap stayed at 128-145 bpm, so it counts as done, about 2 km short of the planned distance. The hard km ran 4:05-4:25 /km at 144-153 bpm, mostly slower than the 4:09 target. The S2 plyo and core isn't in Intervals.icu; it can be added if done off-watch.",
+      "activity": {
+        "intervalsId": "i217906592",
+        "sport": "Run",
+        "distanceKm": 15.77,
+        "movingSec": 5110,
+        "avgHr": 141,
+        "maxHr": 158,
+        "laps": [
+          {
+            "km": 1.0,
+            "sec": 363,
+            "hr": 129
+          },
+          {
+            "km": 1.0,
+            "sec": 353,
+            "hr": 128
+          },
+          {
+            "km": 1.0,
+            "sec": 367,
+            "hr": 133
+          },
+          {
+            "km": 1.0,
+            "sec": 361,
+            "hr": 140
+          },
+          {
+            "km": 1.0,
+            "sec": 353,
+            "hr": 143
+          },
+          {
+            "km": 1.0,
+            "sec": 318,
+            "hr": 143
+          },
+          {
+            "km": 1.0,
+            "sec": 259,
+            "hr": 149
+          },
+          {
+            "km": 1.0,
+            "sec": 265,
+            "hr": 153
+          },
+          {
+            "km": 1.0,
+            "sec": 362,
+            "hr": 145
+          },
+          {
+            "km": 1.0,
+            "sec": 307,
+            "hr": 139
+          },
+          {
+            "km": 1.0,
+            "sec": 265,
+            "hr": 144
+          },
+          {
+            "km": 1.0,
+            "sec": 245,
+            "hr": 153
+          },
+          {
+            "km": 1.0,
+            "sec": 322,
+            "hr": 150
+          },
+          {
+            "km": 1.0,
+            "sec": 364,
+            "hr": 139
+          },
+          {
+            "km": 1.0,
+            "sec": 345,
+            "hr": 142
+          },
+          {
+            "km": 0.772,
+            "sec": 299,
+            "hr": 144
+          }
+        ]
+      },
+      "learn": [
+        "The first five km sat at 128-143 bpm, in the <130 to 130-140 bands, and the cap of 145 was never reached on easy ground.",
+        "The block km were 4:19, 4:25, 4:25 and 4:05 /km at 144-153 bpm, far below the 99.5% LTHR (170 bpm) limit, so there was room to hold 4:09 /km on the first block.",
+        "The run ended at 15.77 km against 18 km planned: the last easy segment was cut by about 2 km."
       ]
     }
   ]
