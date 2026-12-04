@@ -1,6 +1,6 @@
 {
   "source": "intervals.icu",
-  "syncedAt": "2026-12-03T21:46:31+01:00",
+  "syncedAt": "2026-12-04T21:50:00+01:00",
   "days": [
     {
       "date": "2026-10-12",
@@ -1699,6 +1699,16 @@
         "The first five km sat at 128-143 bpm, in the <130 to 130-140 bands, and the cap of 145 was never reached on easy ground.",
         "The block km were 4:19, 4:25, 4:25 and 4:05 /km at 144-153 bpm, far below the 99.5% LTHR (170 bpm) limit, so there was room to hold 4:09 /km on the first block.",
         "The run ended at 15.77 km against 18 km planned: the last easy segment was cut by about 2 km."
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "status": "rest",
+      "headline": "Rest day after the medium-long",
+      "summary": "Planned full rest day, the day after Thursday's 15.77 km medium-long run with race-pace blocks. Nothing recorded in Intervals.icu.",
+      "learn": [
+        "Saturday is 12 km easy plus 6 strides with a cap of 145 bpm (85% of LT 171): Thursday's easy km sat at 128-145 bpm, so start at the same effort and let HR, not pace, set the speed.",
+        "Thursday's run came in about 2 km short of the 18 km planned: a full rest day today is the right way to arrive fresh for Saturday's 12 km."
       ]
     }
   ]
