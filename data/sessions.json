@@ -1,6 +1,6 @@
 {
   "source": "intervals.icu",
-  "syncedAt": "2026-12-04T21:50:00+01:00",
+  "syncedAt": "2026-12-05T21:46:18+01:00",
   "days": [
     {
       "date": "2026-10-12",
@@ -1709,6 +1709,82 @@
       "learn": [
         "Saturday is 12 km easy plus 6 strides with a cap of 145 bpm (85% of LT 171): Thursday's easy km sat at 128-145 bpm, so start at the same effort and let HR, not pace, set the speed.",
         "Thursday's run came in about 2 km short of the 18 km planned: a full rest day today is the right way to arrive fresh for Saturday's 12 km."
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "status": "over",
+      "headline": "Easy run with strides, last km just over the cap",
+      "summary": "Planned 12 km at 60-85% LTHR (cap 145 bpm at LT 171) plus 6 strides, stop by 85 min. Done in the evening: 10.46 km in 1:01:31 at about 5:53 /km, average 136 bpm, max 152. Km 1-9 held 129-140 bpm, but km 10 ran 5:20 /km at 146, one beat over the cap, and the run ended about 1.5 km short with time to spare before the stop-by.",
+      "activity": {
+        "intervalsId": "i218779567",
+        "sport": "Run",
+        "distanceKm": 10.46,
+        "movingSec": 3691,
+        "avgHr": 136,
+        "maxHr": 152,
+        "laps": [
+          {
+            "km": 1.0,
+            "sec": 343,
+            "hr": 130
+          },
+          {
+            "km": 1.0,
+            "sec": 343,
+            "hr": 133
+          },
+          {
+            "km": 1.0,
+            "sec": 344,
+            "hr": 140
+          },
+          {
+            "km": 1.0,
+            "sec": 348,
+            "hr": 135
+          },
+          {
+            "km": 1.0,
+            "sec": 370,
+            "hr": 129
+          },
+          {
+            "km": 1.0,
+            "sec": 373,
+            "hr": 134
+          },
+          {
+            "km": 1.0,
+            "sec": 391,
+            "hr": 135
+          },
+          {
+            "km": 1.0,
+            "sec": 386,
+            "hr": 133
+          },
+          {
+            "km": 1.0,
+            "sec": 329,
+            "hr": 140
+          },
+          {
+            "km": 1.0,
+            "sec": 320,
+            "hr": 146
+          },
+          {
+            "km": 0.46,
+            "sec": 144,
+            "hr": 146
+          }
+        ]
+      },
+      "learn": [
+        "Km 1-4 went out at 5:43-5:48 /km and reached 140 by km 3; km 5-8 at 6:10-6:31 /km settled at 129-135. Starting at about 6:10 /km keeps the first half in the 130-140 band without the early climb.",
+        "Km 10 (5:20 /km, 146 bpm) and the final 0.46 km (about 5:13 /km, 146) pushed past the 145 cap: if the strides were done inside the run, do them after the last easy km with a full walk-back, so they don't lift the lap HR.",
+        "10.46 km in 61 min against 12 km and a stop-by of 85 min: there was room for the last 1.5 km at 6:10-6:30 /km, which would have stayed under 140."
       ]
     }
   ]
