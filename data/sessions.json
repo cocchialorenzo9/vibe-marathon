@@ -1,6 +1,6 @@
 {
   "source": "intervals.icu",
-  "syncedAt": "2026-12-05T21:46:18+01:00",
+  "syncedAt": "2026-12-06T21:46:31+01:00",
   "days": [
     {
       "date": "2026-10-12",
@@ -1785,6 +1785,162 @@
         "Km 1-4 went out at 5:43-5:48 /km and reached 140 by km 3; km 5-8 at 6:10-6:31 /km settled at 129-135. Starting at about 6:10 /km keeps the first half in the 130-140 band without the early climb.",
         "Km 10 (5:20 /km, 146 bpm) and the final 0.46 km (about 5:13 /km, 146) pushed past the 145 cap: if the strides were done inside the run, do them after the last easy km with a full walk-back, so they don't lift the lap HR.",
         "10.46 km in 61 min against 12 km and a stop-by of 85 min: there was room for the last 1.5 km at 6:10-6:30 /km, which would have stayed under 140."
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "status": "over",
+      "headline": "Long run held under the cap for 22 km, finish too hard",
+      "summary": "Planned 22 km at 60-85% LTHR (cap 145 bpm at LT 171) then 20 min at up to 88% LTHR (150 bpm), about 26 km, with fuel test D (diluted honey). Done in the afternoon: 26.30 km in 2:30:14 at 5:43 /km, average 138 bpm, max 165. Km 1-22 all sat at 130-141 bpm, inside the cap, but the final 20 min ran 4:36-5:08 /km and km 24-26 reached 154-160, over the 150 allowed for the finish.",
+      "activity": {
+        "intervalsId": "i219104370",
+        "sport": "Run",
+        "distanceKm": 26.3,
+        "movingSec": 9014,
+        "avgHr": 138,
+        "maxHr": 165,
+        "laps": [
+          {
+            "km": 1.0,
+            "sec": 334,
+            "hr": 133
+          },
+          {
+            "km": 1.0,
+            "sec": 329,
+            "hr": 139
+          },
+          {
+            "km": 1.0,
+            "sec": 352,
+            "hr": 141
+          },
+          {
+            "km": 1.0,
+            "sec": 351,
+            "hr": 137
+          },
+          {
+            "km": 1.0,
+            "sec": 352,
+            "hr": 138
+          },
+          {
+            "km": 1.0,
+            "sec": 354,
+            "hr": 139
+          },
+          {
+            "km": 1.0,
+            "sec": 354,
+            "hr": 139
+          },
+          {
+            "km": 1.0,
+            "sec": 365,
+            "hr": 133
+          },
+          {
+            "km": 1.0,
+            "sec": 427,
+            "hr": 131
+          },
+          {
+            "km": 1.0,
+            "sec": 346,
+            "hr": 134
+          },
+          {
+            "km": 1.0,
+            "sec": 348,
+            "hr": 132
+          },
+          {
+            "km": 1.0,
+            "sec": 351,
+            "hr": 133
+          },
+          {
+            "km": 1.0,
+            "sec": 355,
+            "hr": 135
+          },
+          {
+            "km": 1.0,
+            "sec": 362,
+            "hr": 130
+          },
+          {
+            "km": 1.0,
+            "sec": 355,
+            "hr": 132
+          },
+          {
+            "km": 1.0,
+            "sec": 367,
+            "hr": 135
+          },
+          {
+            "km": 1.0,
+            "sec": 353,
+            "hr": 133
+          },
+          {
+            "km": 1.0,
+            "sec": 356,
+            "hr": 132
+          },
+          {
+            "km": 1.0,
+            "sec": 348,
+            "hr": 138
+          },
+          {
+            "km": 1.0,
+            "sec": 348,
+            "hr": 138
+          },
+          {
+            "km": 1.0,
+            "sec": 343,
+            "hr": 138
+          },
+          {
+            "km": 1.0,
+            "sec": 357,
+            "hr": 136
+          },
+          {
+            "km": 1.0,
+            "sec": 298,
+            "hr": 149
+          },
+          {
+            "km": 1.0,
+            "sec": 308,
+            "hr": 154
+          },
+          {
+            "km": 1.0,
+            "sec": 276,
+            "hr": 160
+          },
+          {
+            "km": 1.0,
+            "sec": 290,
+            "hr": 157
+          },
+          {
+            "km": 0.296,
+            "sec": 85,
+            "hr": 156
+          }
+        ]
+      },
+      "learn": [
+        "The easy part was the best-controlled long run of the block: km 1-22 averaged 5:55 /km at 130-141 bpm, against 13 of 20 km over the cap on Nov 27. Start the same way next Sunday.",
+        "The finish ran 4:53 /km over the last 4.3 km and climbed from 149 to 160 bpm, into the 155-LT band. The step allows up to 150: hold about 5:15-5:25 /km and ease off when the lap HR reaches 150.",
+        "This was fuel test D (diluted honey): log the upper-GI and lower-GI scores (0-10), whether km 9 (7:07 /km) was a stop, whether you could still drink in the last 20 min, and the temperature in the journal, to compare with the Nov 27 run and tests A-C."
       ]
     }
   ]
