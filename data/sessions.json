@@ -1,6 +1,6 @@
 {
   "source": "intervals.icu",
-  "syncedAt": "2026-12-08T21:50:00+01:00",
+  "syncedAt": "2026-12-09T21:46:06+01:00",
   "days": [
     {
       "date": "2026-10-12",
@@ -2056,6 +2056,38 @@
         "Km 1-3 went out at 5:29-5:49 /km and hit 145 by km 3; km 4-11 at 5:31-6:00 /km held 137-142. Opening at about 5:50 /km keeps the start in the 130-140 band instead of touching the cap.",
         "HR drifted from 137-141 (km 4-9) to 142-145 (km 10-15) at the same 5:31-5:51 /km: about 4 bpm of drift over 16 km, a useful baseline to compare after the gel and as fitness builds.",
         "Wednesday's HR check is 5 km at 5:30 /km on the fixed flat route: log the average HR of km 2-5 and the temperature to compare with Nov 4."
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "status": "over",
+      "headline": "HR check done, cool-down km went over the cap",
+      "summary": "Planned 10 min easy, the 5 km HR check at 5:30 /km on the flat route, then 3 km easy (cap 145 bpm at LT 171; the cap doesn't apply during the check), stop by 70 min. Done at night: 10.73 km in 1:00:47 at about 5:40 /km, average 145 bpm, max 159. The check km (laps 3-7, 5:11-5:35 /km) ran 146-152 bpm, but the cool-down also went over: km 9 at 150 and the last 0.73 km at 151.",
+      "activity": {
+        "intervalsId": "i220578919",
+        "sport": "Run",
+        "distanceKm": 10.73,
+        "movingSec": 3647,
+        "avgHr": 145,
+        "maxHr": 159,
+        "laps": [
+          { "km": 1, "sec": 369, "hr": 127 },
+          { "km": 1, "sec": 328, "hr": 141 },
+          { "km": 1, "sec": 322, "hr": 146 },
+          { "km": 1, "sec": 325, "hr": 148 },
+          { "km": 1, "sec": 311, "hr": 149 },
+          { "km": 1, "sec": 324, "hr": 152 },
+          { "km": 1, "sec": 335, "hr": 149 },
+          { "km": 1, "sec": 345, "hr": 145 },
+          { "km": 1, "sec": 352, "hr": 150 },
+          { "km": 1, "sec": 363, "hr": 143 },
+          { "km": 0.73, "sec": 274, "hr": 151 }
+        ]
+      },
+      "learn": [
+        "The HR check's km 2-5 (about laps 4-7) averaged about 150 bpm at about 5:24 /km, against 145 bpm at about 5:35 /km on Nov 4. It ran about 10 s/km faster than the 5:30 target, so the two checks aren't a clean match: hold 5:30 next time and log the temperature.",
+        "The cool-down km 8-10 ran 5:45-6:03 /km at 143-150 bpm, still in the 140-155 band after the check. Drop to about 6:15 /km once the check ends so HR falls back under 145.",
+        "Thursday is 7 km at 95-99% LTHR (162-169 bpm) around 4:30 /km: after tonight's late finish, keep the 3 km warm-up under 145 and ease 5-10 s/km if HR passes 170."
       ]
     }
   ]
