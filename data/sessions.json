@@ -1,6 +1,6 @@
 {
   "source": "intervals.icu",
-  "syncedAt": "2026-12-09T21:46:06+01:00",
+  "syncedAt": "2026-12-10T21:45:55+01:00",
   "days": [
     {
       "date": "2026-10-12",
@@ -2088,6 +2088,40 @@
         "The HR check's km 2-5 (about laps 4-7) averaged about 150 bpm at about 5:24 /km, against 145 bpm at about 5:35 /km on Nov 4. It ran about 10 s/km faster than the 5:30 target, so the two checks aren't a clean match: hold 5:30 next time and log the temperature.",
         "The cool-down km 8-10 ran 5:45-6:03 /km at 143-150 bpm, still in the 140-155 band after the check. Drop to about 6:15 /km once the check ends so HR falls back under 145.",
         "Thursday is 7 km at 95-99% LTHR (162-169 bpm) around 4:30 /km: after tonight's late finish, keep the 3 km warm-up under 145 and ease 5-10 s/km if HR passes 170."
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "status": "done",
+      "headline": "LT run on target pace, cooldown cut short",
+      "summary": "Planned 3 km warmup, 7 km at 95-99% LTHR (162-169 bpm at LT 171, ~4:30 /km), then 6 km cooldown, about 16 km, plus the S2 plyo and core. Done in the evening: 12.19 km in 1:00:47, average 157 bpm, max 173. The 7 threshold km averaged 4:30 /km at 162-170 bpm (mean 167), right on target, but the cooldown stopped after 2.19 km, so the run came in about 3.8 km short. The S2 session isn't in Intervals.icu; it can be added if done off-watch.",
+      "activity": {
+        "intervalsId": "i220983580",
+        "sport": "Run",
+        "distanceKm": 12.19,
+        "movingSec": 3647,
+        "avgHr": 157,
+        "maxHr": 173,
+        "laps": [
+          { "km": 1, "sec": 337, "hr": 133 },
+          { "km": 1, "sec": 312, "hr": 143 },
+          { "km": 1, "sec": 322, "hr": 150 },
+          { "km": 1, "sec": 266, "hr": 162 },
+          { "km": 1, "sec": 256, "hr": 167 },
+          { "km": 1, "sec": 274, "hr": 166 },
+          { "km": 1, "sec": 275, "hr": 168 },
+          { "km": 1, "sec": 273, "hr": 170 },
+          { "km": 1, "sec": 270, "hr": 169 },
+          { "km": 1, "sec": 275, "hr": 170 },
+          { "km": 1, "sec": 367, "hr": 151 },
+          { "km": 1, "sec": 355, "hr": 149 },
+          { "km": 0.187, "sec": 66, "hr": 152 }
+        ]
+      },
+      "learn": [
+        "Threshold km ran 4:26, 4:16, 4:34, 4:35, 4:33, 4:30, 4:35 /km: the 4:16 second km pushed HR to 167 early; start the block at 4:30 and let HR climb into the 162-169 bpm range.",
+        "Km 8 and 10 hit 170 bpm, the 99.5% LTHR ease-off line, with HR still drifting up at a steady 4:33-4:35 /km: on the next LT run ease 5-10 s/km as soon as a lap reads 170.",
+        "Saturday's long run is 28 km with a progression capped at 96% LTHR (164 bpm): Friday's 10 km easy stays under 145 bpm so the legs recover from today's 7 km at threshold."
       ]
     }
   ]
