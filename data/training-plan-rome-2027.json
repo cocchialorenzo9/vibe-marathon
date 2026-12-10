@@ -1408,8 +1408,8 @@
       "label": "Dec 7–Dec 13",
       "bikeNote": "Bike commuting counts as recovery movement, not training volume -- on quality and long-run days take the U-Bahn.",
       "swimNote": "Swimming optional on rest days only; it does not replace running volume.",
-      "tip": "~86 km. Wednesday's HR check is the Dec 9 checkpoint. If resting HR is up >5 bpm for 3+ days or a niggle lasts more than two runs, drop back to last week's volume. Long run = fuel test C.",
-      "estKm": 86.0,
+      "tip": "~80 km (was ~86): skiing Sunday, so the long run (fuel test C) moves to Saturday and Saturday's easy run to Friday. Wednesday's HR check is the Dec 9 checkpoint. If resting HR is up >5 bpm for 3+ days or a niggle lasts more than two runs, drop back to last week's volume.",
+      "estKm": 80,
       "days": [
         {
           "date": "2026-12-07",
@@ -1422,7 +1422,7 @@
           },
           "movement": "Bike commute fine at easy effort.",
           "food": "Normal balanced meals.",
-          "bigPicture": "Endurance 5: ~86 km. Wednesday's HR check is the Dec 9 checkpoint. If resting HR is up >5 bpm for 3+ days or a niggle lasts more than two runs, drop back to last week's volume.",
+          "bigPicture": "Endurance 5: ~80 km (skiing Sunday; long run moves to Saturday). Wednesday's HR check is the Dec 9 checkpoint. If resting HR is up >5 bpm for 3+ days or a niggle lasts more than two runs, drop back to last week's volume.",
           "estKm": null,
           "estMin": {
             "run": 0,
@@ -1477,18 +1477,18 @@
           "training": {
             "type": "tempo",
             "title": "Lactate-threshold run (7 km at LT)",
-            "workout": "Warmup\n- 3km 60-85% LTHR\n\nThreshold\n- 7km 95-99% LTHR\n\nCooldown\n- 5km 60-85% LTHR\n\nThreshold pace ~4:30/km (Dec 1 field test; retest in 3-4 weeks); never above 100% LTHR. Pfitzinger-style tempo: steady, not a race; if HR passes 99.5% LTHR, ease 5-10 s/km.\n\nHOME STRENGTH S2, plyo + core (~30 min): pogo hops 4x20, alternate-leg bounds 4x6/leg, split-squat jumps 3x6/leg, lateral line hops 3x10, dead bug 3x12, side plank 3x45 s/side. ~100 contacts, full recovery between sets.",
-            "estKm": 15
+            "workout": "Warmup\n- 3km 60-85% LTHR\n\nThreshold\n- 7km 95-99% LTHR\n\nCooldown\n- 6km 60-85% LTHR\n\nThreshold pace ~4:30/km (Dec 1 field test; retest in 3-4 weeks); never above 100% LTHR. Pfitzinger-style tempo: steady, not a race; if HR passes 99.5% LTHR, ease 5-10 s/km. Cooldown is 1 km longer than usual to recover some of the km lost to Sunday's ski day.\n\nHOME STRENGTH S2, plyo + core (~30 min): pogo hops 4x20, alternate-leg bounds 4x6/leg, split-squat jumps 3x6/leg, lateral line hops 3x10, dead bug 3x12, side plank 3x45 s/side. ~100 contacts, full recovery between sets.",
+            "estKm": 16
           },
           "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
           "food": "Carbs at the meal before the session; protein + carbs afterwards.",
           "bigPicture": "Endurance 5 (base).",
-          "estKm": 15,
+          "estKm": 16,
           "estMin": {
-            "run": 74,
+            "run": 80,
             "swim": 0,
             "strength": 30,
-            "total": 104
+            "total": 110
           }
         },
         {
@@ -1496,48 +1496,28 @@
           "dayLabel": "Fri Dec 11",
           "training": {
             "type": "easy",
-            "title": "Recovery run",
-            "workout": "- 6.5km 60-79% LTHR\n\n~40 min, stop by 50 min. Slower than feels necessary.",
-            "estKm": 6.5
+            "title": "Easy run + strides",
+            "workout": "- 10km 60-85% LTHR\n\nStrides 6x\n- 20s stride intensity=active\n- 60s walk-back\n\n~59 min, stop by 70 min. Moved from Saturday (long run moves to Saturday, skiing Sunday). Hard ceiling: walk a hill rather than cross it. Strides relaxed, full walk-back recovery. Easy is easy: tomorrow is the long run.",
+            "estKm": 10
           },
           "movement": "Bike commute fine at easy effort.",
-          "food": "Normal balanced meals.",
+          "food": "Carb-rich dinner: tomorrow is the long run.",
           "bigPicture": "Endurance 5 (base).",
-          "estKm": 6.5,
+          "estKm": 10,
           "estMin": {
-            "run": 40,
+            "run": 59,
             "swim": 0,
             "strength": 0,
-            "total": 40
+            "total": 59
           }
         },
         {
           "date": "2026-12-12",
           "dayLabel": "Sat Dec 12",
           "training": {
-            "type": "easy",
-            "title": "Easy run + strides",
-            "workout": "- 10.5km 60-85% LTHR\n\nStrides 6x\n- 20s stride intensity=active\n- 60s walk-back\n\n~62 min, stop by 75 min. Hard ceiling: walk a hill rather than cross it. Strides relaxed, full walk-back recovery.",
-            "estKm": 10.5
-          },
-          "movement": "Bike commute fine at easy effort.",
-          "food": "Normal balanced meals.",
-          "bigPicture": "Endurance 5 (base).",
-          "estKm": 10.5,
-          "estMin": {
-            "run": 62,
-            "swim": 0,
-            "strength": 0,
-            "total": 62
-          }
-        },
-        {
-          "date": "2026-12-13",
-          "dayLabel": "Sun Dec 13",
-          "training": {
             "type": "long",
             "title": "Long run, progression finish (fuel test C)",
-            "workout": "- 22km 60-85% LTHR\n\nProgression\n- 6km 60-96% LTHR\n\nProgress towards ~4:30/km over the last part. Steady progression, not a surge. FUEL TEST C (drink mix only): ~60 g carbs/h from minute 30. Per 60 g carbs: 1:0.8 glucose:fructose drink powder in 450-500 mL (~12-13%). Sip every 10-15 min; no other fuel. Same pre-run meal and timing as the other test runs. After the run, log in the journal: upper-GI score 0-10 (nausea, burping, reflux), lower-GI score 0-10 (urgency, cramps), any stops, whether you could still drink in the last 20 min, and temperature. Otherwise drink to thirst.",
+            "workout": "- 22km 60-85% LTHR\n\nProgression\n- 6km 60-96% LTHR\n\nProgress towards ~4:30/km over the last part. Steady progression, not a surge. Moved from Sunday (skiing): keep the finish at or under 96% LTHR, last week's finish ran over its cap, and you want legs that ski safely tomorrow. FUEL TEST C (drink mix only): ~60 g carbs/h from minute 30. Per 60 g carbs: 1:0.8 glucose:fructose drink powder in 450-500 mL (~12-13%). Sip every 10-15 min; no other fuel. Same pre-run meal and timing as the other test runs. After the run, log in the journal: upper-GI score 0-10 (nausea, burping, reflux), lower-GI score 0-10 (urgency, cramps), any stops, whether you could still drink in the last 20 min, and temperature. Otherwise drink to thirst.",
             "estKm": 28
           },
           "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
@@ -1550,13 +1530,33 @@
             "strength": 0,
             "total": 151
           }
+        },
+        {
+          "date": "2026-12-13",
+          "dayLabel": "Sun Dec 13",
+          "training": {
+            "type": "rest",
+            "title": "Ski day (no run)",
+            "workout": "Skiing instead of the long run, which moved to Saturday. Keep it recreational: it still loads the quads and adds aerobic time. Stop before the legs are gone, since tired legs are when ski injuries happen. No run today; Monday's swim/rest follows.",
+            "estKm": null
+          },
+          "movement": "Skiing. Rehydrate and eat protein + carbs afterwards.",
+          "food": "Normal balanced meals; carbs and fluids through the ski day.",
+          "bigPicture": "Endurance 5 (base).",
+          "estKm": null,
+          "estMin": {
+            "run": 0,
+            "swim": 0,
+            "strength": 0,
+            "total": 0
+          }
         }
       ],
       "estHours": {
-        "run": 7.9,
+        "run": 7.3,
         "swim": 0.6,
         "strength": 1.2,
-        "total": 9.7
+        "total": 9.1
       }
     },
     {
