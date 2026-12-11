@@ -1,6 +1,6 @@
 {
   "source": "intervals.icu",
-  "syncedAt": "2026-12-10T21:45:55+01:00",
+  "syncedAt": "2026-12-11T21:47:01+01:00",
   "days": [
     {
       "date": "2026-10-12",
@@ -2122,6 +2122,38 @@
         "Threshold km ran 4:26, 4:16, 4:34, 4:35, 4:33, 4:30, 4:35 /km: the 4:16 second km pushed HR to 167 early; start the block at 4:30 and let HR climb into the 162-169 bpm range.",
         "Km 8 and 10 hit 170 bpm, the 99.5% LTHR ease-off line, with HR still drifting up at a steady 4:33-4:35 /km: on the next LT run ease 5-10 s/km as soon as a lap reads 170.",
         "Saturday's long run is 28 km with a progression capped at 96% LTHR (164 bpm): Friday's 10 km easy stays under 145 bpm so the legs recover from today's 7 km at threshold."
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "status": "over",
+      "headline": "Easy run with strides, one km just over the cap",
+      "summary": "Planned 10 km at 60-85% LTHR (cap 145 bpm at LT 171) plus 6 strides, stop by 70 min. Done in the evening: 10.43 km in 56:34 at about 5:25 /km, average 138 bpm, max 154. Every full km sat at 127-142 bpm except km 6, which ran 5:23 /km at 146, one beat over the cap.",
+      "activity": {
+        "intervalsId": "i221395930",
+        "sport": "Run",
+        "distanceKm": 10.43,
+        "movingSec": 3394,
+        "avgHr": 138,
+        "maxHr": 154,
+        "laps": [
+          { "km": 1, "sec": 361, "hr": 127 },
+          { "km": 1, "sec": 333, "hr": 132 },
+          { "km": 1, "sec": 336, "hr": 138 },
+          { "km": 1, "sec": 326, "hr": 139 },
+          { "km": 1, "sec": 313, "hr": 137 },
+          { "km": 1, "sec": 323, "hr": 146 },
+          { "km": 1, "sec": 311, "hr": 142 },
+          { "km": 1, "sec": 317, "hr": 141 },
+          { "km": 1, "sec": 310, "hr": 140 },
+          { "km": 1, "sec": 314, "hr": 140 },
+          { "km": 0.425, "sec": 151, "hr": 134 }
+        ]
+      },
+      "learn": [
+        "Km 5-10 ran 5:10-5:23 /km, about 35 s/km quicker than the 5:53 average of last Saturday's easy run, and km 6 tipped to 146. Easy pace sits nearer 5:40-6:00 /km: hold that and the whole run stays in the 130-140 band.",
+        "Tomorrow is the 28 km long run with a 6 km progression capped at 96% LTHR (164 bpm): keep km 1-22 under 145 at about 5:55 /km, as on Dec 6, so there's room for the finish.",
+        "Fuel test C tomorrow (drink mix only, ~60 g carbs/h from minute 30): same pre-run meal and timing as tests A, B and D, and log the GI scores and temperature afterwards."
       ]
     }
   ]
