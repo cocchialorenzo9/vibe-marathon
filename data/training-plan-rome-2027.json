@@ -1408,7 +1408,7 @@
       "label": "Dec 7–Dec 13",
       "bikeNote": "Bike commuting counts as recovery movement, not training volume -- on quality and long-run days take the U-Bahn.",
       "swimNote": "Swimming optional on rest days only; it does not replace running volume.",
-      "tip": "~80 km (was ~86): skiing Sunday, so the long run (fuel test C) moves to Saturday and Saturday's easy run to Friday. Wednesday's HR check is the Dec 9 checkpoint. If resting HR is up >5 bpm for 3+ days or a niggle lasts more than two runs, drop back to last week's volume.",
+      "tip": "~80 km (was ~86): Saturday's easy run moved to Friday for a planned Sunday ski day; skiing was then cancelled, so Saturday is rest and the long run (fuel test C) stays on Sunday. Wednesday's HR check is the Dec 9 checkpoint. If resting HR is up >5 bpm for 3+ days or a niggle lasts more than two runs, drop back to last week's volume.",
       "estKm": 80,
       "days": [
         {
@@ -1422,7 +1422,7 @@
           },
           "movement": "Bike commute fine at easy effort.",
           "food": "Normal balanced meals.",
-          "bigPicture": "Endurance 5: ~80 km (skiing Sunday; long run moves to Saturday). Wednesday's HR check is the Dec 9 checkpoint. If resting HR is up >5 bpm for 3+ days or a niggle lasts more than two runs, drop back to last week's volume.",
+          "bigPicture": "Endurance 5: ~80 km (easy run moved to Friday, Saturday rest, long run Sunday). Wednesday's HR check is the Dec 9 checkpoint. If resting HR is up >5 bpm for 3+ days or a niggle lasts more than two runs, drop back to last week's volume.",
           "estKm": null,
           "estMin": {
             "run": 0,
@@ -1497,11 +1497,11 @@
           "training": {
             "type": "easy",
             "title": "Easy run + strides",
-            "workout": "- 10km 60-85% LTHR\n\nStrides 6x\n- 20s stride intensity=active\n- 60s walk-back\n\n~59 min, stop by 70 min. Moved from Saturday (long run moves to Saturday, skiing Sunday). Hard ceiling: walk a hill rather than cross it. Strides relaxed, full walk-back recovery. Easy is easy: tomorrow is the long run.",
+            "workout": "- 10km 60-85% LTHR\n\nStrides 6x\n- 20s stride intensity=active\n- 60s walk-back\n\n~59 min, stop by 70 min. Moved from Saturday. Hard ceiling: walk a hill rather than cross it. Strides relaxed, full walk-back recovery.",
             "estKm": 10
           },
           "movement": "Bike commute fine at easy effort.",
-          "food": "Carb-rich dinner: tomorrow is the long run.",
+          "food": "Normal balanced meals.",
           "bigPicture": "Endurance 5 (base).",
           "estKm": 10,
           "estMin": {
@@ -1515,9 +1515,29 @@
           "date": "2026-12-12",
           "dayLabel": "Sat Dec 12",
           "training": {
+            "type": "rest",
+            "title": "Rest day",
+            "workout": "Full rest: the planned Sunday ski day was cancelled, so the long run is back on Sunday and today is rest. Easy walk or bike is fine; no run.",
+            "estKm": null
+          },
+          "movement": "Easy walk or bike commute only.",
+          "food": "Carb-rich dinner: tomorrow is the long run.",
+          "bigPicture": "Endurance 5 (base).",
+          "estKm": null,
+          "estMin": {
+            "run": 0,
+            "swim": 0,
+            "strength": 0,
+            "total": 0
+          }
+        },
+        {
+          "date": "2026-12-13",
+          "dayLabel": "Sun Dec 13",
+          "training": {
             "type": "long",
             "title": "Long run, progression finish (fuel test C)",
-            "workout": "- 22km 60-85% LTHR\n\nProgression\n- 6km 60-96% LTHR\n\nProgress towards ~4:30/km over the last part. Steady progression, not a surge. Moved from Sunday (skiing): keep the finish at or under 96% LTHR, last week's finish ran over its cap, and you want legs that ski safely tomorrow. FUEL TEST C (drink mix only): ~60 g carbs/h from minute 30. Per 60 g carbs: 1:0.8 glucose:fructose drink powder in 450-500 mL (~12-13%). Sip every 10-15 min; no other fuel. Same pre-run meal and timing as the other test runs. After the run, log in the journal: upper-GI score 0-10 (nausea, burping, reflux), lower-GI score 0-10 (urgency, cramps), any stops, whether you could still drink in the last 20 min, and temperature. Otherwise drink to thirst.",
+            "workout": "- 22km 60-85% LTHR\n\nProgression\n- 6km 60-96% LTHR\n\nProgress towards ~4:30/km over the last part. Steady progression, not a surge. Keep the finish at or under 96% LTHR: last week's finish ran over its cap. FUEL TEST C (drink mix only): ~60 g carbs/h from minute 30. Per 60 g carbs: 1:0.8 glucose:fructose drink powder in 450-500 mL (~12-13%). Sip every 10-15 min; no other fuel. Same pre-run meal and timing as the other test runs. After the run, log in the journal: upper-GI score 0-10 (nausea, burping, reflux), lower-GI score 0-10 (urgency, cramps), any stops, whether you could still drink in the last 20 min, and temperature. Otherwise drink to thirst.",
             "estKm": 28
           },
           "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
@@ -1529,26 +1549,6 @@
             "swim": 0,
             "strength": 0,
             "total": 151
-          }
-        },
-        {
-          "date": "2026-12-13",
-          "dayLabel": "Sun Dec 13",
-          "training": {
-            "type": "rest",
-            "title": "Ski day (no run)",
-            "workout": "Skiing instead of the long run, which moved to Saturday. Keep it recreational: it still loads the quads and adds aerobic time. Stop before the legs are gone, since tired legs are when ski injuries happen. No run today; Monday's swim/rest follows.",
-            "estKm": null
-          },
-          "movement": "Skiing. Rehydrate and eat protein + carbs afterwards.",
-          "food": "Normal balanced meals; carbs and fluids through the ski day.",
-          "bigPicture": "Endurance 5 (base).",
-          "estKm": null,
-          "estMin": {
-            "run": 0,
-            "swim": 0,
-            "strength": 0,
-            "total": 0
           }
         }
       ],
