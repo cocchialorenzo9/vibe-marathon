@@ -1,6 +1,6 @@
 {
   "source": "intervals.icu",
-  "syncedAt": "2026-12-13T21:47:15+01:00",
+  "syncedAt": "2026-12-15T21:47:16+01:00",
   "days": [
     {
       "date": "2026-10-12",
@@ -2212,6 +2212,52 @@
         "Km 2-22 mostly sat at 141-145 bpm, against 130-141 on Dec 6 at a similar 5:54 /km: the cap was nearly touched all day, and km 19-21 sped up to 5:28-5:33 /km and pushed km 21 to 147. Hold about 6:00 /km in the last easy km so the cap has room before the finish.",
         "The finish was controlled this time: 4:57, 4:57, 4:40 /km at 154-156 bpm, well under the 164 bpm cap, after last week's finish went over its 150. Next progression can lean towards 4:30 /km in the last 2 km while HR stays under 164.",
         "This was fuel test C (drink mix only): log the upper-GI and lower-GI scores (0-10), whether km 5 (6:54 /km) and km 22 (6:37 /km) were stops, whether you could still drink in the last 20 min, and the temperature, to compare with test D on Dec 6."
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "status": "none",
+      "headline": "Easy swim not recorded",
+      "summary": "Planned an easy 30-40 min pool session (~1.5-2 km, RPE 3) in place of the recovery run, the day after the 27 km long run. No swim is in Intervals.icu; it can be added if it was done off-watch.",
+      "learn": [
+        "After Sunday's 27.07 km at 144 bpm average, skipping the recovery swim costs little in a recovery week; if it was skipped, the easy runs that follow should stay well under the 145 bpm cap so the week still recovers."
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "status": "over",
+      "headline": "Easy run with strides, too quick for the cap",
+      "summary": "Planned 14 km at 60-85% LTHR (cap 145 bpm at LT 171) plus 6 strides, stop by 95 min, and a short recovery-week strength session. Done in the afternoon: 15.62 km in 1:25:09 at about 5:27 /km, average 144 bpm, max 169. Eight of the 15 full km went over the cap (146-150 bpm at 5:05-5:36 /km), and the last 0.62 km with the strides reached 161. A 53 min weight-training session followed (avg 94 bpm), covering the planned strength.",
+      "activity": {
+        "intervalsId": "i223131258",
+        "sport": "Run",
+        "distanceKm": 15.62,
+        "movingSec": 5109,
+        "avgHr": 144,
+        "maxHr": 169,
+        "laps": [
+          { "km": 1, "sec": 326, "hr": 134 },
+          { "km": 1, "sec": 328, "hr": 140 },
+          { "km": 1, "sec": 336, "hr": 142 },
+          { "km": 1, "sec": 380, "hr": 131 },
+          { "km": 1, "sec": 312, "hr": 149 },
+          { "km": 1, "sec": 307, "hr": 150 },
+          { "km": 1, "sec": 325, "hr": 147 },
+          { "km": 1, "sec": 331, "hr": 142 },
+          { "km": 1, "sec": 319, "hr": 147 },
+          { "km": 1, "sec": 336, "hr": 146 },
+          { "km": 1, "sec": 323, "hr": 149 },
+          { "km": 1, "sec": 333, "hr": 142 },
+          { "km": 1, "sec": 317, "hr": 147 },
+          { "km": 1, "sec": 335, "hr": 144 },
+          { "km": 1, "sec": 305, "hr": 149 },
+          { "km": 0.616, "sec": 197, "hr": 161 }
+        ]
+      },
+      "learn": [
+        "Km 5-15 ran 5:05-5:36 /km at 142-150 bpm: at this pace HR now sits around the cap even on fresh legs. In a recovery week, about 5:50-6:00 /km keeps easy km in the 130-140 band.",
+        "The run went 1.6 km past the planned 14 km: in a recovery week stop at the prescribed distance; the strides alone are enough quality.",
+        "Tomorrow's 14 km medium-long run has the same 145 bpm cap: open at about 6:00 /km, take the gel at about 45 min, and ease off whenever a km reads over 145."
       ]
     }
   ]
