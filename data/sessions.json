@@ -1,6 +1,6 @@
 {
   "source": "intervals.icu",
-  "syncedAt": "2026-12-15T21:47:16+01:00",
+  "syncedAt": "2026-12-16T21:47:11+01:00",
   "days": [
     {
       "date": "2026-10-12",
@@ -2258,6 +2258,41 @@
         "Km 5-15 ran 5:05-5:36 /km at 142-150 bpm: at this pace HR now sits around the cap even on fresh legs. In a recovery week, about 5:50-6:00 /km keeps easy km in the 130-140 band.",
         "The run went 1.6 km past the planned 14 km: in a recovery week stop at the prescribed distance; the strides alone are enough quality.",
         "Tomorrow's 14 km medium-long run has the same 145 bpm cap: open at about 6:00 /km, take the gel at about 45 min, and ease off whenever a km reads over 145."
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "status": "done",
+      "headline": "Medium-long run comfortably under the cap",
+      "summary": "Planned 14 km at 60-85% LTHR (cap 145 bpm at LT 171) with one gel at about 45 min. Done in the evening: 13.85 km in 1:12:44 at about 5:15 /km, average 137 bpm, max 148. Every full km lap sat at 124-143 bpm, so the whole run stayed under the cap, finishing about 0.15 km short of 14 km.",
+      "activity": {
+        "intervalsId": "i223611791",
+        "sport": "Run",
+        "distanceKm": 13.85,
+        "movingSec": 4364,
+        "avgHr": 137,
+        "maxHr": 148,
+        "laps": [
+          { "km": 1, "sec": 329, "hr": 124 },
+          { "km": 1, "sec": 314, "hr": 135 },
+          { "km": 1, "sec": 321, "hr": 139 },
+          { "km": 1, "sec": 320, "hr": 137 },
+          { "km": 1, "sec": 314, "hr": 133 },
+          { "km": 1, "sec": 319, "hr": 139 },
+          { "km": 1, "sec": 316, "hr": 137 },
+          { "km": 1, "sec": 316, "hr": 137 },
+          { "km": 1, "sec": 311, "hr": 139 },
+          { "km": 1, "sec": 311, "hr": 139 },
+          { "km": 1, "sec": 299, "hr": 140 },
+          { "km": 1, "sec": 305, "hr": 140 },
+          { "km": 1, "sec": 307, "hr": 143 },
+          { "km": 0.852, "sec": 283, "hr": 140 }
+        ]
+      },
+      "learn": [
+        "Km 2-10 ran 5:11-5:21 /km at 133-139 bpm, against 142-150 bpm at 5:05-5:36 /km yesterday: a similar pace sat about 8 bpm lower today, back in the 130-140 band.",
+        "Km 11-13 sped up to 4:59-5:07 /km and HR rose to 140-143, two beats from the cap. Holding about 5:15 /km to the end keeps the last km in the 130-140 band too.",
+        "Thursday is 12.5 km with the same 145 bpm cap, but Friday's recovery run is capped at 79% LTHR (135 bpm): run it at about 6:00 /km or slower so the legs are fresh for Pisa."
       ]
     }
   ]
