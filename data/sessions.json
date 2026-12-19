@@ -1,6 +1,6 @@
 {
   "source": "intervals.icu",
-  "syncedAt": "2026-12-17T21:47:08+01:00",
+  "syncedAt": "2026-12-19T21:50:00+01:00",
   "days": [
     {
       "date": "2026-10-12",
@@ -2327,6 +2327,49 @@
         "Km 10-12 ran 5:21-5:47 /km at 148 bpm, while km 4-5 ran 5:13-5:16 /km at 137-141: the same effort cost about 8 bpm more late in the run. That is drift on the third run in three days (15.6, 13.9 and 12.9 km), not pace creep.",
         "When the watch shows 145 with 3-4 km left, drop to about 5:50-6:00 /km straight away rather than holding pace; the last km then stay at or under the cap instead of settling at 148-151.",
         "Friday's recovery run is capped at 79% LTHR (135 bpm), 10 beats below today's average: start at 6:00 /km or slower and keep all 8.5 km in the 130-140 band or below before the trip to Pisa."
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "status": "moved",
+      "movedTo": "2026-12-19",
+      "headline": "Recovery run pushed to Saturday",
+      "summary": "Planned 8.5 km recovery run at 60-79% LTHR (cap 135 bpm at LT 171), ~52 min. Nothing was recorded on Friday; the recovery run was done on Saturday 19 Dec instead (9.4 km).",
+      "learn": [
+        "The recovery run slipped one day and landed on the travel day to Pisa, the day before the half marathon. It was still 9.4 km, so Sunday starts with no extra fatigue only if it stayed easy: see Saturday's laps."
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "status": "extra",
+      "movedFrom": "2026-12-18",
+      "headline": "Friday's recovery run, three km just over the cap",
+      "summary": "Rest day planned (travel to Pisa, optional 20 min shakeout), but Friday's 8.5 km recovery run was done today: 9.4 km in 56:26 at about 6:00 /km, average 134 bpm, max 171. Cap is 135 bpm (79% LTHR): km 3, 6 and 9 went to 136-137, so by the strict check it ran 1-2 bpm over, with the other six full km at 127-134.",
+      "activity": {
+        "intervalsId": "i224804967",
+        "sport": "Run",
+        "distanceKm": 9.4,
+        "movingSec": 3386,
+        "avgHr": 134,
+        "maxHr": 171,
+        "hrNote": "Max 171 comes in the last 0.4 km (160 bpm average) as the run ended; not part of the easy effort.",
+        "laps": [
+          { "km": 1.0, "sec": 335, "hr": 127 },
+          { "km": 1.0, "sec": 360, "hr": 131 },
+          { "km": 1.0, "sec": 392, "hr": 136 },
+          { "km": 1.0, "sec": 341, "hr": 130 },
+          { "km": 1.0, "sec": 389, "hr": 129 },
+          { "km": 1.0, "sec": 380, "hr": 137 },
+          { "km": 1.0, "sec": 353, "hr": 134 },
+          { "km": 1.0, "sec": 354, "hr": 131 },
+          { "km": 1.0, "sec": 340, "hr": 136 },
+          { "km": 0.395, "sec": 141, "hr": 160 }
+        ]
+      },
+      "learn": [
+        "Km 3 (6:32 /km) and km 6 (6:20 /km) hit 136 and 137 bpm even when slower than km 1 (5:35 /km, 127 bpm): HR here follows time into the run, not pace, so slowing down further would not have kept it under 135.",
+        "Sunday's half marathon cap is 145 bpm (85% LTHR) at about 6:00 /km: today's 6:00 /km average sat at 134 bpm, well inside the 130-140 band, so that pace leaves about 11 bpm of room.",
+        "The last 0.4 km ran 5:57 /km at 160 bpm with a max of 171, a jump of about 25 bpm in 400 m: keep any stop-start finish like that out of Sunday's first 5 km."
       ]
     }
   ]
