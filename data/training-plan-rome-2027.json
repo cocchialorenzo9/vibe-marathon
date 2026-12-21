@@ -1722,27 +1722,27 @@
       "label": "Dec 21–Dec 27",
       "bikeNote": "Bike commuting counts as recovery movement, not training volume -- on quality and long-run days take the U-Bahn.",
       "swimNote": "Swimming optional on rest days only; it does not replace running volume.",
-      "tip": "Holiday week: sessions can move, but keep the total, the threshold run and Thursday's race-pace run. Sleep matters more than any session; alcohol after hard days slows muscle repair. Long run = fuel test B.",
+      "tip": "Holiday week: sessions can move, but keep the total, the threshold run and Thursday's race-pace run. Sleep matters more than any session; alcohol after hard days slows muscle repair. Long run = fuel test B. Moved: recovery run now Monday (after Pisa), swim on Saturday.",
       "estKm": 88.0,
       "days": [
         {
           "date": "2026-12-21",
           "dayLabel": "Mon Dec 21",
           "training": {
-            "type": "swim",
-            "title": "Pool session -- easy swim",
-            "workout": "Easy pool session, 30-40 min (~1.5-2 km): relaxed freestyle with a few technique drills, RPE 3, no hard sets. Replaces this day's recovery run; those km moved into the week's other easy runs.",
-            "estKm": null
+            "type": "easy",
+            "title": "Recovery run",
+            "workout": "- 10km 60-79% LTHR\n\n~62 min, stop by 75 min. Slower than feels necessary. Moved from Saturday: day after Pisa, so keep it truly easy.",
+            "estKm": 10.0
           },
           "movement": "Bike commute fine at easy effort.",
           "food": "Normal balanced meals.",
           "bigPicture": "LT + endurance 1: Holiday week: sessions can move, but keep the total, the threshold run and Thursday's race-pace run. Sleep matters more than any session; alcohol after hard days slows muscle repair.",
-          "estKm": null,
+          "estKm": 10.0,
           "estMin": {
-            "run": 0,
-            "swim": 35,
+            "run": 62,
+            "swim": 0,
             "strength": 0,
-            "total": 35
+            "total": 62
           }
         },
         {
@@ -1829,20 +1829,20 @@
           "date": "2026-12-26",
           "dayLabel": "Sat Dec 26",
           "training": {
-            "type": "easy",
-            "title": "Recovery run",
-            "workout": "- 10km 60-79% LTHR\n\n~62 min, stop by 75 min. Slower than feels necessary.",
-            "estKm": 10.0
+            "type": "swim",
+            "title": "Pool session -- easy swim",
+            "workout": "Easy pool session, 30-40 min (~1.5-2 km): relaxed freestyle with a few technique drills, RPE 3, no hard sets. Moved from Monday so today is a no-impact day before tomorrow's long run.",
+            "estKm": null
           },
           "movement": "Bike commute fine at easy effort.",
           "food": "Normal balanced meals.",
           "bigPicture": "LT + endurance 1 (specific).",
-          "estKm": 10.0,
+          "estKm": null,
           "estMin": {
-            "run": 62,
-            "swim": 0,
+            "run": 0,
+            "swim": 35,
             "strength": 0,
-            "total": 62
+            "total": 35
           }
         },
         {
