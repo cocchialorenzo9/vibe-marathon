@@ -1722,96 +1722,36 @@
       "label": "Dec 21–Dec 27",
       "bikeNote": "Bike commuting counts as recovery movement, not training volume -- on quality and long-run days take the U-Bahn.",
       "swimNote": "Swimming optional on rest days only; it does not replace running volume.",
-      "tip": "Holiday week: sessions can move, but keep the total, the threshold run and Thursday's race-pace run. Sleep matters more than any session; alcohol after hard days slows muscle repair. Long run = fuel test B.",
+      "tip": "Holiday week: sessions can move, but keep the total, the threshold run and Thursday's race-pace run. Sleep matters more than any session; alcohol after hard days slows muscle repair. Long run = fuel test B. Moved: recovery run now Monday (after Pisa), swim on Saturday. Tue run missed: threshold moved to Wed, medium-long to Thu, race-pace to Fri.",
       "estKm": 88.0,
       "days": [
         {
           "date": "2026-12-21",
           "dayLabel": "Mon Dec 21",
           "training": {
-            "type": "swim",
-            "title": "Pool session -- easy swim",
-            "workout": "Easy pool session, 30-40 min (~1.5-2 km): relaxed freestyle with a few technique drills, RPE 3, no hard sets. Replaces this day's recovery run; those km moved into the week's other easy runs.",
-            "estKm": null
+            "type": "easy",
+            "title": "Recovery run",
+            "workout": "- 10km 60-79% LTHR\n\n~62 min, stop by 75 min. Slower than feels necessary. Moved from Saturday: day after Pisa, so keep it truly easy.",
+            "estKm": 10.0
           },
           "movement": "Bike commute fine at easy effort.",
           "food": "Normal balanced meals.",
           "bigPicture": "LT + endurance 1: Holiday week: sessions can move, but keep the total, the threshold run and Thursday's race-pace run. Sleep matters more than any session; alcohol after hard days slows muscle repair.",
-          "estKm": null,
+          "estKm": 10.0,
           "estMin": {
-            "run": 0,
-            "swim": 35,
+            "run": 62,
+            "swim": 0,
             "strength": 0,
-            "total": 35
+            "total": 62
           }
         },
         {
           "date": "2026-12-22",
           "dayLabel": "Tue Dec 22",
           "training": {
-            "type": "tempo",
-            "title": "Lactate-threshold run (8 km at LT)",
-            "workout": "Warmup\n- 3km 60-85% LTHR\n\nThreshold\n- 8km 95-99% LTHR\n\nCooldown\n- 5km 60-85% LTHR\n\nThreshold pace ~4:30/km (Dec 1 field test; retest in 3-4 weeks); never above 100% LTHR. Pfitzinger-style tempo: steady, not a race; if HR passes 99.5% LTHR, ease 5-10 s/km.\n\nHOME STRENGTH S1, max strength (~40 min, after the run): Bulgarian split squat 4x5-6/leg, single-leg Romanian deadlift 4x6/leg, single-leg calf raise 4x6-8/leg straight knee + 3x8 bent knee, single-leg hip thrust 3x8/leg, Copenhagen plank 3x20-30 s/side. Load (backpack or dumbbells) so the last rep is hard but clean; 3 s lowering, 2 min rest; add load when every set hits the top of the range.",
-            "estKm": 16
-          },
-          "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
-          "food": "Carbs at the meal before the session; protein + carbs afterwards.",
-          "bigPicture": "LT + endurance 1 (specific).",
-          "estKm": 16,
-          "estMin": {
-            "run": 78,
-            "swim": 0,
-            "strength": 40,
-            "total": 118
-          }
-        },
-        {
-          "date": "2026-12-23",
-          "dayLabel": "Wed Dec 23",
-          "training": {
-            "type": "medium-long",
-            "title": "Medium-long run",
-            "workout": "- 21km 60-85% LTHR\n\nPfitzinger-style medium-long run. One gel at ~45 min to keep the gut trained.",
-            "estKm": 21
-          },
-          "movement": "Bike commute fine at easy effort.",
-          "food": "Normal balanced meals.",
-          "bigPicture": "LT + endurance 1 (specific).",
-          "estKm": 21,
-          "estMin": {
-            "run": 119,
-            "swim": 0,
-            "strength": 0,
-            "total": 119
-          }
-        },
-        {
-          "date": "2026-12-24",
-          "dayLabel": "Thu Dec 24",
-          "training": {
-            "type": "tempo",
-            "title": "Race-pace run (MP 4:09)",
-            "workout": "Warmup\n- 15m 60-85% LTHR\n\nMarathon pace 2x\n- 4km 4:09/km Pace\n- 1km jog\n\nRace-pace feel practice, Marathon Handbook-style. If lap HR passes 99.5% LTHR, run the rest at 4:16.\n\nHOME STRENGTH S2, plyo + core (~30 min): pogo hops 4x20, alternate-leg bounds 4x6/leg, split-squat jumps 3x6/leg, lateral line hops 3x10, dead bug 3x12, side plank 3x45 s/side. ~100 contacts, full recovery between sets.",
-            "estKm": 13
-          },
-          "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
-          "food": "Carbs at the meal before the session; protein + carbs afterwards.",
-          "bigPicture": "LT + endurance 1 (specific).",
-          "estKm": 13,
-          "estMin": {
-            "run": 61,
-            "swim": 0,
-            "strength": 30,
-            "total": 91
-          }
-        },
-        {
-          "date": "2026-12-25",
-          "dayLabel": "Fri Dec 25",
-          "training": {
             "type": "rest",
-            "title": "Rest day",
-            "workout": "Christmas -- rest or an easy walk.",
+            "title": "Rest day (missed)",
+            "workout": "Threshold run not done; moved to Wednesday.",
             "estKm": null
           },
           "movement": "Bike both ways fine.",
@@ -1826,23 +1766,83 @@
           }
         },
         {
-          "date": "2026-12-26",
-          "dayLabel": "Sat Dec 26",
+          "date": "2026-12-23",
+          "dayLabel": "Wed Dec 23",
           "training": {
-            "type": "easy",
-            "title": "Recovery run",
-            "workout": "- 10km 60-79% LTHR\n\n~62 min, stop by 75 min. Slower than feels necessary.",
-            "estKm": 10.0
+            "type": "tempo",
+            "title": "Lactate-threshold run (8 km at LT)",
+            "workout": "Warmup\n- 3km 60-85% LTHR\n\nThreshold\n- 8km 95-99% LTHR\n\nCooldown\n- 5km 60-85% LTHR\n\nThreshold pace ~4:30/km (Dec 1 field test; retest in 3-4 weeks); never above 100% LTHR. Pfitzinger-style tempo: steady, not a race; if HR passes 99.5% LTHR, ease 5-10 s/km.\n\nHOME STRENGTH S1, max strength (~40 min, after the run): Bulgarian split squat 4x5-6/leg, single-leg Romanian deadlift 4x6/leg, single-leg calf raise 4x6-8/leg straight knee + 3x8 bent knee, single-leg hip thrust 3x8/leg, Copenhagen plank 3x20-30 s/side. Load (backpack or dumbbells) so the last rep is hard but clean; 3 s lowering, 2 min rest; add load when every set hits the top of the range.\n\nMoved from Tuesday (missed).",
+            "estKm": 16
+          },
+          "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
+          "food": "Carbs at the meal before the session; protein + carbs afterwards.",
+          "bigPicture": "LT + endurance 1 (specific).",
+          "estKm": 16,
+          "estMin": {
+            "run": 78,
+            "swim": 0,
+            "strength": 40,
+            "total": 118
+          }
+        },
+        {
+          "date": "2026-12-24",
+          "dayLabel": "Thu Dec 24",
+          "training": {
+            "type": "medium-long",
+            "title": "Medium-long run",
+            "workout": "- 21km 60-85% LTHR\n\nPfitzinger-style medium-long run. One gel at ~45 min to keep the gut trained. Moved from Wednesday; keep it at the low end of the HR range, race-pace run is tomorrow.",
+            "estKm": 21
           },
           "movement": "Bike commute fine at easy effort.",
           "food": "Normal balanced meals.",
           "bigPicture": "LT + endurance 1 (specific).",
-          "estKm": 10.0,
+          "estKm": 21,
           "estMin": {
-            "run": 62,
+            "run": 119,
             "swim": 0,
             "strength": 0,
-            "total": 62
+            "total": 119
+          }
+        },
+        {
+          "date": "2026-12-25",
+          "dayLabel": "Fri Dec 25",
+          "training": {
+            "type": "tempo",
+            "title": "Race-pace run (MP 4:09)",
+            "workout": "Warmup\n- 15m 60-85% LTHR\n\nMarathon pace 2x\n- 4km 4:09/km Pace\n- 1km jog\n\nRace-pace feel practice, Marathon Handbook-style. If lap HR passes 99.5% LTHR, run the rest at 4:16.\n\nHOME STRENGTH S2, plyo + core (~30 min): pogo hops 4x20, alternate-leg bounds 4x6/leg, split-squat jumps 3x6/leg, lateral line hops 3x10, dead bug 3x12, side plank 3x45 s/side. ~100 contacts, full recovery between sets.\n\nMoved from Thursday (Christmas Day). If legs are flat after yesterday's 21 km, run the rest at 4:16.",
+            "estKm": 13
+          },
+          "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
+          "food": "Carbs at the meal before the session; protein + carbs afterwards.",
+          "bigPicture": "LT + endurance 1 (specific).",
+          "estKm": 13,
+          "estMin": {
+            "run": 61,
+            "swim": 0,
+            "strength": 30,
+            "total": 91
+          }
+        },
+        {
+          "date": "2026-12-26",
+          "dayLabel": "Sat Dec 26",
+          "training": {
+            "type": "swim",
+            "title": "Pool session -- easy swim",
+            "workout": "Easy pool session, 30-40 min (~1.5-2 km): relaxed freestyle with a few technique drills, RPE 3, no hard sets. Moved from Monday so today is a no-impact day before tomorrow's long run.",
+            "estKm": null
+          },
+          "movement": "Bike commute fine at easy effort.",
+          "food": "Normal balanced meals.",
+          "bigPicture": "LT + endurance 1 (specific).",
+          "estKm": null,
+          "estMin": {
+            "run": 0,
+            "swim": 35,
+            "strength": 0,
+            "total": 35
           }
         },
         {
