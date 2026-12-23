@@ -1722,7 +1722,7 @@
       "label": "Dec 21–Dec 27",
       "bikeNote": "Bike commuting counts as recovery movement, not training volume -- on quality and long-run days take the U-Bahn.",
       "swimNote": "Swimming optional on rest days only; it does not replace running volume.",
-      "tip": "Holiday week: sessions can move, but keep the total, the threshold run and Thursday's race-pace run. Sleep matters more than any session; alcohol after hard days slows muscle repair. Long run = fuel test B. Moved: recovery run now Monday (after Pisa), swim on Saturday.",
+      "tip": "Holiday week: sessions can move, but keep the total, the threshold run and Thursday's race-pace run. Sleep matters more than any session; alcohol after hard days slows muscle repair. Long run = fuel test B. Moved: recovery run now Monday (after Pisa), swim on Saturday. Tue run missed: threshold moved to Wed, medium-long to Thu, race-pace to Fri.",
       "estKm": 88.0,
       "days": [
         {
@@ -1749,9 +1749,29 @@
           "date": "2026-12-22",
           "dayLabel": "Tue Dec 22",
           "training": {
+            "type": "rest",
+            "title": "Rest day (missed)",
+            "workout": "Threshold run not done; moved to Wednesday.",
+            "estKm": null
+          },
+          "movement": "Bike both ways fine.",
+          "food": "Normal balanced meals.",
+          "bigPicture": "LT + endurance 1 (specific).",
+          "estKm": null,
+          "estMin": {
+            "run": 0,
+            "swim": 0,
+            "strength": 0,
+            "total": 0
+          }
+        },
+        {
+          "date": "2026-12-23",
+          "dayLabel": "Wed Dec 23",
+          "training": {
             "type": "tempo",
             "title": "Lactate-threshold run (8 km at LT)",
-            "workout": "Warmup\n- 3km 60-85% LTHR\n\nThreshold\n- 8km 95-99% LTHR\n\nCooldown\n- 5km 60-85% LTHR\n\nThreshold pace ~4:30/km (Dec 1 field test; retest in 3-4 weeks); never above 100% LTHR. Pfitzinger-style tempo: steady, not a race; if HR passes 99.5% LTHR, ease 5-10 s/km.\n\nHOME STRENGTH S1, max strength (~40 min, after the run): Bulgarian split squat 4x5-6/leg, single-leg Romanian deadlift 4x6/leg, single-leg calf raise 4x6-8/leg straight knee + 3x8 bent knee, single-leg hip thrust 3x8/leg, Copenhagen plank 3x20-30 s/side. Load (backpack or dumbbells) so the last rep is hard but clean; 3 s lowering, 2 min rest; add load when every set hits the top of the range.",
+            "workout": "Warmup\n- 3km 60-85% LTHR\n\nThreshold\n- 8km 95-99% LTHR\n\nCooldown\n- 5km 60-85% LTHR\n\nThreshold pace ~4:30/km (Dec 1 field test; retest in 3-4 weeks); never above 100% LTHR. Pfitzinger-style tempo: steady, not a race; if HR passes 99.5% LTHR, ease 5-10 s/km.\n\nHOME STRENGTH S1, max strength (~40 min, after the run): Bulgarian split squat 4x5-6/leg, single-leg Romanian deadlift 4x6/leg, single-leg calf raise 4x6-8/leg straight knee + 3x8 bent knee, single-leg hip thrust 3x8/leg, Copenhagen plank 3x20-30 s/side. Load (backpack or dumbbells) so the last rep is hard but clean; 3 s lowering, 2 min rest; add load when every set hits the top of the range.\n\nMoved from Tuesday (missed).",
             "estKm": 16
           },
           "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
@@ -1766,12 +1786,12 @@
           }
         },
         {
-          "date": "2026-12-23",
-          "dayLabel": "Wed Dec 23",
+          "date": "2026-12-24",
+          "dayLabel": "Thu Dec 24",
           "training": {
             "type": "medium-long",
             "title": "Medium-long run",
-            "workout": "- 21km 60-85% LTHR\n\nPfitzinger-style medium-long run. One gel at ~45 min to keep the gut trained.",
+            "workout": "- 21km 60-85% LTHR\n\nPfitzinger-style medium-long run. One gel at ~45 min to keep the gut trained. Moved from Wednesday; keep it at the low end of the HR range, race-pace run is tomorrow.",
             "estKm": 21
           },
           "movement": "Bike commute fine at easy effort.",
@@ -1786,12 +1806,12 @@
           }
         },
         {
-          "date": "2026-12-24",
-          "dayLabel": "Thu Dec 24",
+          "date": "2026-12-25",
+          "dayLabel": "Fri Dec 25",
           "training": {
             "type": "tempo",
             "title": "Race-pace run (MP 4:09)",
-            "workout": "Warmup\n- 15m 60-85% LTHR\n\nMarathon pace 2x\n- 4km 4:09/km Pace\n- 1km jog\n\nRace-pace feel practice, Marathon Handbook-style. If lap HR passes 99.5% LTHR, run the rest at 4:16.\n\nHOME STRENGTH S2, plyo + core (~30 min): pogo hops 4x20, alternate-leg bounds 4x6/leg, split-squat jumps 3x6/leg, lateral line hops 3x10, dead bug 3x12, side plank 3x45 s/side. ~100 contacts, full recovery between sets.",
+            "workout": "Warmup\n- 15m 60-85% LTHR\n\nMarathon pace 2x\n- 4km 4:09/km Pace\n- 1km jog\n\nRace-pace feel practice, Marathon Handbook-style. If lap HR passes 99.5% LTHR, run the rest at 4:16.\n\nHOME STRENGTH S2, plyo + core (~30 min): pogo hops 4x20, alternate-leg bounds 4x6/leg, split-squat jumps 3x6/leg, lateral line hops 3x10, dead bug 3x12, side plank 3x45 s/side. ~100 contacts, full recovery between sets.\n\nMoved from Thursday (Christmas Day). If legs are flat after yesterday's 21 km, run the rest at 4:16.",
             "estKm": 13
           },
           "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
@@ -1803,26 +1823,6 @@
             "swim": 0,
             "strength": 30,
             "total": 91
-          }
-        },
-        {
-          "date": "2026-12-25",
-          "dayLabel": "Fri Dec 25",
-          "training": {
-            "type": "rest",
-            "title": "Rest day",
-            "workout": "Christmas -- rest or an easy walk.",
-            "estKm": null
-          },
-          "movement": "Bike both ways fine.",
-          "food": "Normal balanced meals.",
-          "bigPicture": "LT + endurance 1 (specific).",
-          "estKm": null,
-          "estMin": {
-            "run": 0,
-            "swim": 0,
-            "strength": 0,
-            "total": 0
           }
         },
         {
