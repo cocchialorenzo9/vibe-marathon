@@ -1,6 +1,6 @@
 {
   "source": "intervals.icu",
-  "syncedAt": "2026-12-25T21:47:03+01:00",
+  "syncedAt": "2026-12-27T21:47:11+01:00",
   "days": [
     {
       "date": "2026-10-12",
@@ -2384,6 +2384,21 @@
       "summary": "Planned 15 min warm-up and 2 x 4 km at 4:09 /km (4:16 as the fallback) with 1 km jog, then ~30 min of plyo and core. Done in the morning: 15.87 km in 1:27:40, average 144 bpm, max 167, never past the 170 ceiling (99.5% LTHR). The 1 km auto laps do not line up with the reps, but the fast full laps ran 4:14-4:32 (km 5-7) and 4:39-4:43 (km 9-12), slower than both targets. No strength session recorded.",
       "activity": {"intervalsId": "i227580075", "sport": "Run", "distanceKm": 15.87, "movingSec": 5260, "avgHr": 144, "maxHr": 167, "laps": [{"km": 1, "sec": 320, "hr": 119}, {"km": 1, "sec": 313, "hr": 134}, {"km": 1, "sec": 350, "hr": 139}, {"km": 1, "sec": 276, "hr": 145}, {"km": 1, "sec": 254, "hr": 154}, {"km": 1, "sec": 264, "hr": 162}, {"km": 1, "sec": 272, "hr": 163}, {"km": 1, "sec": 343, "hr": 161}, {"km": 1, "sec": 279, "hr": 157}, {"km": 1, "sec": 283, "hr": 161}, {"km": 1, "sec": 282, "hr": 162}, {"km": 1, "sec": 280, "hr": 162}, {"km": 1, "sec": 422, "hr": 143}, {"km": 1, "sec": 409, "hr": 132}, {"km": 1, "sec": 488, "hr": 129}, {"km": 0.867, "sec": 425, "hr": 121}]},
       "learn": ["Km 9-12 held 4:39-4:43 /km at 157-162 bpm, about 30 s/km off 4:09 the day after 21 km: read it as tired legs, not as a verdict on marathon pace.", "Km 5-7 went 4:14, 4:24, 4:32 while HR rose from 154 to 163 bpm: next time open at 4:16 on tired legs and hold it evenly.", "Press lap at the start and end of each rep so the rep pace can be read directly.", "Saturday is the easy swim (30-40 min, no hard sets): use it to recover before Sunday's long run with fuel test B."]
+    },
+    {
+      "date": "2026-12-26",
+      "status": "none",
+      "headline": "No swim recorded",
+      "summary": "Planned an easy 30-40 min pool session (~1.5-2 km). No swim in Intervals.icu, only a 5.33 km afternoon walk (1:15:55, average 90 bpm). If you swam without the watch, it can be added.",
+      "learn": ["The walk averaged 90 bpm with a max of 113, so Saturday still worked as a low-load day before the long run.", "Monday 28 Dec is another easy 30-40 min swim: record it on the watch so it shows up here."]
+    },
+    {
+      "date": "2026-12-27",
+      "status": "over",
+      "headline": "27 km long run, over the cap from km 20",
+      "summary": "Planned 24 km at 60-85% LTHR (cap 145 bpm at LT 171), then 20 min at up to 88% (150 bpm), ~28 km in all with fuel test B. Done in the morning: 27.02 km in 2:45:33 of moving time at about 6:08 /km, average 137 bpm, max 178. Km 1-19 stayed at or under 145 bpm; km 20-22 read 146-148, over the cap. The part after km 24 lasted about 15 of the 20 min, with the last km at 159, above its 150 limit.",
+      "activity": {"intervalsId": "i228326351", "sport": "Run", "distanceKm": 27.02, "movingSec": 9933, "avgHr": 137, "maxHr": 178, "laps": [{"km": 1, "sec": 517, "hr": 120}, {"km": 1, "sec": 344, "hr": 127}, {"km": 1, "sec": 345, "hr": 131}, {"km": 1, "sec": 380, "hr": 131}, {"km": 1, "sec": 379, "hr": 134}, {"km": 1, "sec": 412, "hr": 142}, {"km": 1, "sec": 403, "hr": 132}, {"km": 1, "sec": 376, "hr": 129}, {"km": 1, "sec": 415, "hr": 139}, {"km": 1, "sec": 533, "hr": 130}, {"km": 1, "sec": 342, "hr": 139}, {"km": 1, "sec": 558, "hr": 118}, {"km": 1, "sec": 378, "hr": 135}, {"km": 1, "sec": 349, "hr": 140}, {"km": 1, "sec": 398, "hr": 143}, {"km": 1, "sec": 371, "hr": 145}, {"km": 1, "sec": 458, "hr": 127}, {"km": 1, "sec": 453, "hr": 138}, {"km": 1, "sec": 326, "hr": 145}, {"km": 1, "sec": 336, "hr": 146}, {"km": 1, "sec": 333, "hr": 148}, {"km": 1, "sec": 314, "hr": 147}, {"km": 1, "sec": 339, "hr": 143}, {"km": 1, "sec": 329, "hr": 144}, {"km": 1, "sec": 290, "hr": 146}, {"km": 1, "sec": 249, "hr": 150}, {"km": 1, "sec": 342, "hr": 159}]},
+      "learn": ["Km 20-22 ran 5:14-5:36 /km at 146-148 bpm, while km 2-5 ran 5:44-6:20 at 127-134. Late in a long run, ease off when a lap shows 145 instead of speeding up.", "Km 26 went at 4:09 /km, exactly marathon pace, at 150 bpm; km 27 then read 159 at 5:42 /km with a max of 178, above LT (171). The finish was meant to stay at or under 150 bpm, so build it gradually and leave marathon pace for the race-pace runs.", "Log fuel test B in the journal while it is fresh: upper and lower GI 0-10, any stops, whether you could still drink in the last 20 min, and the temperature. The winning strategy gets picked from these tests."]
     }
   ]
 }
