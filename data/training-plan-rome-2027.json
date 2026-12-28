@@ -120,7 +120,7 @@
       "week": 16,
       "date": "2027-01-27",
       "name": "10K checkpoint",
-      "rule": "<=38:00 2:55 on track (MP 4:09); 38-39 -> re-target sub-3 (MP 4:15-4:16); 39-40 -> re-target 3:00-3:05 (MP ~4:20); >40 -> re-target ~3:08-3:12 (MP ~4:25-4:30). Volume stays as written either way. Run 4 days after a 6-day break: if borderline, let the Feb 14 half decide."
+      "rule": "<=38:00 2:55 on track (MP 4:09); 38-39 -> re-target sub-3 (MP 4:15-4:16); 39-40 -> re-target 3:00-3:05 (MP ~4:20); >40 -> re-target ~3:08-3:12 (MP ~4:25-4:30). Volume stays as written either way. Run 4 days after a 5-day break: if borderline, let the Feb 14 half decide."
     },
     {
       "week": 18,
@@ -2193,8 +2193,8 @@
       "label": "Jan 11–Jan 17",
       "bikeNote": "Bike commuting counts as recovery movement, not training volume -- on quality and long-run days take the U-Bahn.",
       "swimNote": "Swimming optional on rest days only; it does not replace running volume.",
-      "tip": "~55.5 km. Recovery week, fitted around the dives: no running for 12-24 h after diving, nothing hard for ~24 h.",
-      "estKm": 55.5,
+      "tip": "~46.5 km. Recovery week, fitted around the dives: no running for 12-24 h after diving, nothing hard for ~24 h.",
+      "estKm": 46.5,
       "days": [
         {
           "date": "2027-01-11",
@@ -2207,7 +2207,7 @@
           },
           "movement": "Easy walking only.",
           "food": "Normal balanced meals.",
-          "bigPicture": "LT + endurance 4 (recovery): ~55.5 km. Recovery week, fitted around the dives: no running for 12-24 h after diving, nothing hard for ~24 h.",
+          "bigPicture": "LT + endurance 4 (recovery): ~46.5 km. Recovery week, fitted around the dives: no running for 12-24 h after diving, nothing hard for ~24 h.",
           "estKm": null,
           "estMin": {
             "run": 0,
@@ -2282,7 +2282,7 @@
           "training": {
             "type": "easy",
             "title": "Recovery run",
-            "workout": "- 7.5km 60-79% LTHR\n\n~46 min, stop by 55 min. Before the boat, only once it is light. Very easy, no strides; hot and humid, so drink well before diving.",
+            "workout": "- 7.5km 60-79% LTHR\n\n~46 min, stop by 55 min. Before the boat, only once it is light. Finish at least 45 min before meeting the boat. Very easy, no strides; hot and humid, so drink well before diving.",
             "estKm": 7.5
           },
           "movement": "Easy walking only.",
@@ -2320,28 +2320,28 @@
           "date": "2027-01-17",
           "dayLabel": "Sun Jan 17",
           "training": {
-            "type": "long",
-            "title": "Long run",
-            "workout": "- 22km 60-85% LTHR\n\nEasy only, early but in daylight. If it starts less than 24 h after Saturday's last dive, cut it to 12-15 km (dive-safety advice: no running for 12-24 h after diving).\n\nGut training: ~75 g carbs/h from minute 30, using the fuel-test winner, each gel with ~150-250 mL room-temp water; log GI symptoms 0-10. Otherwise drink to thirst.",
-            "estKm": 22
+            "type": "easy",
+            "title": "Easy run",
+            "workout": "- 13km 60-85% LTHR\n\n~74 min, stop by 90 min. Early but in daylight, truly easy: it falls ~18 h after Saturday's last dive, inside the 12-24 h window where dive-safety advice is not to run. Cut from 22 km for that reason; skip it if anything feels off. One gel and water.",
+            "estKm": 13.0
           },
           "movement": "Easy walking only.",
-          "food": "Carb-rich dinner the night before; fuel during the run as described; recovery meal with protein + carbs within ~1h.",
+          "food": "Normal balanced meals.",
           "bigPicture": "LT + endurance 4 (recovery) (specific).",
-          "estKm": 22,
+          "estKm": 13.0,
           "estMin": {
-            "run": 125,
+            "run": 74,
             "swim": 0,
             "strength": 0,
-            "total": 125
+            "total": 74
           }
         }
       ],
       "estHours": {
-        "run": 5.2,
+        "run": 4.3,
         "swim": 0.0,
         "strength": 0.0,
-        "total": 5.2
+        "total": 4.3
       }
     },
     {
@@ -2556,7 +2556,7 @@
           "training": {
             "type": "race",
             "title": "10K race / time trial (checkpoint)",
-            "workout": "15' easy + 4 strides -> 10 km all-out -> easy cool-down. GATE: <=38:00 = 2:55 on track; 38:00-39:00 = re-target sub-3 (MP 4:15-4:16); 39:00-40:00 = re-target 3:00-3:05 (MP ~4:20); >40:00 = re-target ~3:08-3:12. Early, on a flat measured track. Moved from Jan 23. Only 4 days back from a 6-day break: if the result is borderline, let the Feb 14 half decide.",
+            "workout": "15' easy + 4 strides -> 10 km all-out -> easy cool-down. GATE: <=38:00 = 2:55 on track; 38:00-39:00 = re-target sub-3 (MP 4:15-4:16); 39:00-40:00 = re-target 3:00-3:05 (MP ~4:20); >40:00 = re-target ~3:08-3:12. Early, on a flat measured track. Moved from Jan 23. Only 4 days back from a 5-day break: if the result is borderline, let the Feb 14 half decide.",
             "estKm": 16
           },
           "movement": "Easy walking only.",
