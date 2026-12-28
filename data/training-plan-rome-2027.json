@@ -4,7 +4,7 @@
   "race": "Maratona di Roma 2027",
   "raceDate": "2027-03-14",
   "goalPace": "MP 4:09/km (2:55:00 pace) in training and on race day; 2:55 leaves ~5 min of slack under 3:00",
-  "goalFinish": "2:55:00, raced at 4:09/km (the same pace as all marathon-pace training), which leaves ~5 min of slack under 3:00. The Jan 23 10K and Feb 14 HM checkpoints can re-target to sub-3 (4:15-4:16/km), 3:00-3:05 or ~3:08-3:12. Baseline: Munich 2026-10-11 chip 3:19:43",
+  "goalFinish": "2:55:00, raced at 4:09/km (the same pace as all marathon-pace training), which leaves ~5 min of slack under 3:00. The Jan 27 10K and Feb 14 HM checkpoints can re-target to sub-3 (4:15-4:16/km), 3:00-3:05 or ~3:08-3:12. Baseline: Munich 2026-10-11 chip 3:19:43",
   "strengthProgram": {
     "why": "Heavy strength and plyometric training improve running economy in distance runners without hurting endurance (Balsalobre-Fernandez 2016 meta-analysis; Blagrove 2018 review). Munich's block had 2 sessions in total.",
     "equipment": "At home: a backpack you can load with books or water bottles (10-20 kg), a stair or sturdy step, a mat. Adjustable dumbbells or a kettlebell make it easier to keep loads heavy as you get stronger.",
@@ -89,12 +89,12 @@
       },
       {
         "week": 12,
-        "date": "2027-01-03",
+        "date": "2026-12-31",
         "strategy": "A"
       }
     ],
     "record": "Upper-GI 0-10, lower-GI 0-10, stops, able to drink in last 20 min, temperature. Same pre-run meal and timing each time.",
-    "decision": "On Jan 3: pick the strategy with the lowest mean (upper + lower) GI score; tie -> simpler/cheaper. It becomes the race fuel for all specific-block long runs, MP sessions, the HM and Rome. If every strategy averages >=3 or GI stops recur, see a sports dietitian/GP (e.g. fructose malabsorption breath test) before raising the carb target further.",
+    "decision": "After the Dec 31 run: pick the strategy with the lowest mean (upper + lower) GI score; tie -> simpler/cheaper. It becomes the race fuel for all specific-block long runs, MP sessions, the HM and Rome. If every strategy averages >=3 or GI stops recur, see a sports dietitian/GP (e.g. fructose malabsorption breath test) before raising the carb target further.",
     "caveats": "n-of-1 with 2 runs per arm: good enough to spot a clear winner, not to separate small differences. Week 6's test C comes right after two days ill and is shortened to ~85 min, and week 7's test D is a Friday run after a night bus; week 11 is Christmas week; note anything unusual eaten the day before."
   },
   "gates": [
@@ -117,10 +117,10 @@
       "rule": "Easy 21 km with sister at ~6:00/km, HR <=85% LTHR. Fuel and cup-drinking rehearsal."
     },
     {
-      "week": 15,
-      "date": "2027-01-23",
+      "week": 16,
+      "date": "2027-01-27",
       "name": "10K checkpoint",
-      "rule": "<=38:00 2:55 on track (MP 4:09); 38-39 -> re-target sub-3 (MP 4:15-4:16); 39-40 -> re-target 3:00-3:05 (MP ~4:20); >40 -> re-target ~3:08-3:12 (MP ~4:25-4:30). Volume stays as written either way."
+      "rule": "<=38:00 2:55 on track (MP 4:09); 38-39 -> re-target sub-3 (MP 4:15-4:16); 39-40 -> re-target 3:00-3:05 (MP ~4:20); >40 -> re-target ~3:08-3:12 (MP ~4:25-4:30). Volume stays as written either way. Run 4 days after a 6-day break: if borderline, let the Feb 14 half decide."
     },
     {
       "week": 18,
@@ -1879,8 +1879,8 @@
       "label": "Dec 28–Jan 3",
       "bikeNote": "Bike commuting counts as recovery movement, not training volume -- on quality and long-run days take the U-Bahn.",
       "swimNote": "Swimming optional on rest days only; it does not replace running volume.",
-      "tip": "~94 km. Fuel test ends Sunday: pick the winning strategy for the rest of the block. Long run = fuel test A.",
-      "estKm": 93.0,
+      "tip": "~76 km, trimmed to fit the week. The long run (fuel test A) is Thursday Dec 31: the session to protect. Pick the winning fuel afterwards.",
+      "estKm": 76.0,
       "days": [
         {
           "date": "2026-12-28",
@@ -1893,7 +1893,7 @@
           },
           "movement": "Bike commute fine at easy effort.",
           "food": "Normal balanced meals.",
-          "bigPicture": "LT + endurance 2: ~94 km. Fuel test ends Sunday: pick the winning strategy for the rest of the block.",
+          "bigPicture": "LT + endurance 2: ~76 km, trimmed to fit the week. The long run (fuel test A) is Thursday Dec 31: the session to protect. Pick the winning fuel afterwards.",
           "estKm": null,
           "estMin": {
             "run": 0,
@@ -1906,29 +1906,9 @@
           "date": "2026-12-29",
           "dayLabel": "Tue Dec 29",
           "training": {
-            "type": "medium-long",
-            "title": "Medium-long run",
-            "workout": "- 19km 60-85% LTHR\n\nPfitzinger-style medium-long run. One gel at ~45 min to keep the gut trained.",
-            "estKm": 19
-          },
-          "movement": "Bike commute fine at easy effort.",
-          "food": "Normal balanced meals.",
-          "bigPicture": "LT + endurance 2 (specific).",
-          "estKm": 19,
-          "estMin": {
-            "run": 107,
-            "swim": 0,
-            "strength": 0,
-            "total": 107
-          }
-        },
-        {
-          "date": "2026-12-30",
-          "dayLabel": "Wed Dec 30",
-          "training": {
             "type": "tempo",
             "title": "Lactate-threshold run (8 km at LT)",
-            "workout": "Warmup\n- 3km 60-85% LTHR\n\nThreshold\n- 8km 95-99% LTHR\n\nCooldown\n- 5km 60-85% LTHR\n\nThreshold pace ~4:30/km (Dec 1 field test; retest in 3-4 weeks); never above 100% LTHR. Pfitzinger-style tempo: steady, not a race; if HR passes 99.5% LTHR, ease 5-10 s/km.\n\nHOME STRENGTH S1, max strength (~40 min, after the run): Bulgarian split squat 4x5-6/leg, single-leg Romanian deadlift 4x6/leg, single-leg calf raise 4x6-8/leg straight knee + 3x8 bent knee, single-leg hip thrust 3x8/leg, Copenhagen plank 3x20-30 s/side. Load (backpack or dumbbells) so the last rep is hard but clean; 3 s lowering, 2 min rest; add load when every set hits the top of the range.",
+            "workout": "Warmup\n- 3km 60-85% LTHR\n\nThreshold\n- 8km 95-99% LTHR\n\nCooldown\n- 5km 60-85% LTHR\n\nThreshold pace ~4:30/km (Dec 1 field test; retest in 3-4 weeks); never above 100% LTHR. Pfitzinger-style tempo: steady, not a race; if HR passes 99.5% LTHR, ease 5-10 s/km.\n\nHOME STRENGTH S1, max strength (~40 min, after the run): Bulgarian split squat 4x5-6/leg, single-leg Romanian deadlift 4x6/leg, single-leg calf raise 4x6-8/leg straight knee + 3x8 bent knee, single-leg hip thrust 3x8/leg, Copenhagen plank 3x20-30 s/side. Load (backpack or dumbbells) so the last rep is hard but clean; 3 s lowering, 2 min rest; add load when every set hits the top of the range.\n\nMoved from Wednesday. If the legs still feel heavy from Sunday's hills in the warm-up, run an easy 12 km instead.",
             "estKm": 16
           },
           "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
@@ -1943,23 +1923,43 @@
           }
         },
         {
-          "date": "2026-12-31",
-          "dayLabel": "Thu Dec 31",
+          "date": "2026-12-30",
+          "dayLabel": "Wed Dec 30",
           "training": {
             "type": "easy",
             "title": "Easy run",
-            "workout": "- 14km 60-85% LTHR\n\n~79 min, stop by 95 min. Hard ceiling: walk a hill rather than cross it. New Year's Eve: run in the morning\n\nHOME STRENGTH S2, plyo + core (~30 min): pogo hops 4x20, alternate-leg bounds 4x6/leg, split-squat jumps 3x6/leg, lateral line hops 3x10, dead bug 3x12, side plank 3x45 s/side. ~100 contacts, full recovery between sets.",
-            "estKm": 14.0
+            "workout": "- 12km 60-85% LTHR\n\n~68 min, stop by 80 min. Hard ceiling: walk a hill rather than cross it. Tomorrow is the long run.",
+            "estKm": 12.0
           },
           "movement": "Bike commute fine at easy effort.",
           "food": "Normal balanced meals.",
           "bigPicture": "LT + endurance 2 (specific).",
-          "estKm": 14.0,
+          "estKm": 12.0,
           "estMin": {
-            "run": 79,
+            "run": 68,
             "swim": 0,
-            "strength": 30,
-            "total": 109
+            "strength": 0,
+            "total": 68
+          }
+        },
+        {
+          "date": "2026-12-31",
+          "dayLabel": "Thu Dec 31",
+          "training": {
+            "type": "long",
+            "title": "Long run, progression finish (fuel test A)",
+            "workout": "- 24km 60-85% LTHR\n\nProgression\n- 6km 60-96% LTHR\n\nProgress towards ~4:30/km over the last part. Steady progression, not a surge. FUEL TEST A (commercial gels): ~65 g carbs/h from minute 30 as 1:0.8 glucose:fructose gels, one every 20-25 min, each with 150-200 mL room-temp water. Same pre-run meal and timing as the other test runs. After the run, log in the journal: upper-GI score 0-10 (nausea, burping, reflux), lower-GI score 0-10 (urgency, cramps), any stops, whether you could still drink in the last 20 min, and temperature. Otherwise drink to thirst.\n\nMoved from Sunday Jan 3. Run it in the morning. Last really long run for several weeks: if the legs are heavy, skip the progression and keep the km easy.",
+            "estKm": 30
+          },
+          "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
+          "food": "Carb-rich dinner the night before; fuel during the run as described; recovery meal with protein + carbs within ~1h.",
+          "bigPicture": "LT + endurance 2 (specific).",
+          "estKm": 30,
+          "estMin": {
+            "run": 163,
+            "swim": 0,
+            "strength": 0,
+            "total": 163
           }
         },
         {
@@ -1987,47 +1987,47 @@
           "dayLabel": "Sat Jan 2",
           "training": {
             "type": "easy",
-            "title": "Easy run + strides",
-            "workout": "- 14km 60-85% LTHR\n\nStrides 6x\n- 20s stride intensity=active\n- 60s walk-back\n\n~82 min, stop by 95 min. Hard ceiling: walk a hill rather than cross it. Strides relaxed, full walk-back recovery.",
-            "estKm": 14.0
+            "title": "Easy run",
+            "workout": "- 10km 60-85% LTHR\n\n~57 min, stop by 70 min. Morning, no strides.",
+            "estKm": 10.0
           },
-          "movement": "Bike commute fine at easy effort.",
+          "movement": "Easy walking only.",
           "food": "Normal balanced meals.",
           "bigPicture": "LT + endurance 2 (specific).",
-          "estKm": 14.0,
+          "estKm": 10.0,
           "estMin": {
-            "run": 82,
+            "run": 57,
             "swim": 0,
             "strength": 0,
-            "total": 82
+            "total": 57
           }
         },
         {
           "date": "2027-01-03",
           "dayLabel": "Sun Jan 3",
           "training": {
-            "type": "long",
-            "title": "Long run, progression finish (fuel test A)",
-            "workout": "- 24km 60-85% LTHR\n\nProgression\n- 6km 60-96% LTHR\n\nProgress towards ~4:30/km over the last part. Steady progression, not a surge. FUEL TEST A (commercial gels): ~65 g carbs/h from minute 30 as 1:0.8 glucose:fructose gels, one every 20-25 min, each with 150-200 mL room-temp water. Same pre-run meal and timing as the other test runs. After the run, log in the journal: upper-GI score 0-10 (nausea, burping, reflux), lower-GI score 0-10 (urgency, cramps), any stops, whether you could still drink in the last 20 min, and temperature. Otherwise drink to thirst.",
-            "estKm": 30
+            "type": "easy",
+            "title": "Easy run (after light skiing)",
+            "workout": "- 8km 60-85% LTHR\n\n~45 min, stop by 55 min. Altitude and tired legs make this slower than usual: go by heart rate, not pace. Eat and change into dry clothes after skiing, run 60-90 min later and be done by about 16:30, before wet paths freeze. First 10 min very easy; if the quads hurt downhill, stop at 5 km. Icy paths: use a treadmill. No strength.",
+            "estKm": 8.0
           },
-          "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
-          "food": "Carb-rich dinner the night before; fuel during the run as described; recovery meal with protein + carbs within ~1h.",
+          "movement": "Light skiing only: easy slopes, done by 13:00-14:00.",
+          "food": "Carbs and a drink straight after skiing, before the run.",
           "bigPicture": "LT + endurance 2 (specific).",
-          "estKm": 30,
+          "estKm": 8.0,
           "estMin": {
-            "run": 163,
+            "run": 45,
             "swim": 0,
             "strength": 0,
-            "total": 163
+            "total": 45
           }
         }
       ],
       "estHours": {
-        "run": 8.5,
+        "run": 6.8,
         "swim": 0.6,
-        "strength": 1.2,
-        "total": 10.2
+        "strength": 0.7,
+        "total": 8.1
       }
     },
     {
@@ -2036,36 +2036,76 @@
       "label": "Jan 4–Jan 10",
       "bikeNote": "Bike commuting counts as recovery movement, not training volume -- on quality and long-run days take the U-Bahn.",
       "swimNote": "Swimming optional on rest days only; it does not replace running volume.",
-      "tip": "~100 km, first 100+ week. First long run with a marathon-pace segment, at 2:55 pace (4:09/km).",
-      "estKm": 100.0,
+      "tip": "~71 km instead of 100. Light skiing with easy runs afterwards through Tuesday, rest Wednesday, key session Thursday (12 km at MP). Don't chase the missing km.",
+      "estKm": 71.0,
       "days": [
         {
           "date": "2027-01-04",
           "dayLabel": "Mon Jan 4",
           "training": {
-            "type": "swim",
-            "title": "Pool session -- easy swim",
-            "workout": "Easy pool session, 30-40 min (~1.5-2 km): relaxed freestyle with a few technique drills, RPE 3, no hard sets. Replaces this day's recovery run; those km moved into the week's other easy runs.",
-            "estKm": null
+            "type": "easy",
+            "title": "Easy run (after light skiing)",
+            "workout": "- 10km 60-85% LTHR\n\n~57 min, stop by 70 min. Altitude and tired legs make this slower than usual: go by heart rate, not pace. Eat and change into dry clothes after skiing, run 60-90 min later and be done by about 16:30, before wet paths freeze. First 10 min very easy; if the quads hurt downhill, stop at 5 km. Icy paths: use a treadmill. No strength.",
+            "estKm": 10.0
           },
-          "movement": "Bike commute fine at easy effort.",
-          "food": "Normal balanced meals.",
-          "bigPicture": "LT + endurance 3: ~100 km, first 100+ week. First long run with a marathon-pace segment, at 2:55 pace (4:09/km).",
-          "estKm": null,
+          "movement": "Light skiing only: easy slopes, done by 13:00-14:00.",
+          "food": "Carbs and a drink straight after skiing, before the run.",
+          "bigPicture": "LT + endurance 3: ~71 km instead of 100. Light skiing with easy runs afterwards through Tuesday, rest Wednesday, key session Thursday (12 km at MP). Don't chase the missing km.",
+          "estKm": 10.0,
           "estMin": {
-            "run": 0,
-            "swim": 35,
+            "run": 57,
+            "swim": 0,
             "strength": 0,
-            "total": 35
+            "total": 57
           }
         },
         {
           "date": "2027-01-05",
           "dayLabel": "Tue Jan 5",
           "training": {
+            "type": "easy",
+            "title": "Recovery run (after light skiing)",
+            "workout": "- 8km 60-79% LTHR\n\n~49 min, stop by 60 min. Shortest ski day, to keep the legs for Thursday's marathon-pace run. Altitude and tired legs make this slower than usual: go by heart rate, not pace. Eat and change into dry clothes after skiing, run 60-90 min later and be done by about 16:30, before wet paths freeze. First 10 min very easy; if the quads hurt downhill, stop at 5 km. Icy paths: use a treadmill. No strength.",
+            "estKm": 8.0
+          },
+          "movement": "Light skiing only: easy slopes, done by 13:00-14:00.",
+          "food": "Carbs and a drink straight after skiing, before the run.",
+          "bigPicture": "LT + endurance 3 (specific).",
+          "estKm": 8.0,
+          "estMin": {
+            "run": 49,
+            "swim": 0,
+            "strength": 0,
+            "total": 49
+          }
+        },
+        {
+          "date": "2027-01-06",
+          "dayLabel": "Wed Jan 6",
+          "training": {
+            "type": "rest",
+            "title": "Rest day",
+            "workout": "Rest before tomorrow's marathon-pace run.",
+            "estKm": null
+          },
+          "movement": "Easy walking only.",
+          "food": "Normal balanced meals.",
+          "bigPicture": "LT + endurance 3 (specific).",
+          "estKm": null,
+          "estMin": {
+            "run": 0,
+            "swim": 0,
+            "strength": 0,
+            "total": 0
+          }
+        },
+        {
+          "date": "2027-01-07",
+          "dayLabel": "Thu Jan 7",
+          "training": {
             "type": "tempo",
-            "title": "Lactate-threshold run (9 km at LT)",
-            "workout": "Warmup\n- 3km 60-85% LTHR\n\nThreshold\n- 9km 95-99% LTHR\n\nCooldown\n- 5km 60-85% LTHR\n\nThreshold pace ~4:30/km (Dec 1 field test; retest in 3-4 weeks); never above 100% LTHR. Pfitzinger-style tempo: steady, not a race; if HR passes 99.5% LTHR, ease 5-10 s/km.\n\nHOME STRENGTH S1, max strength (~40 min, after the run): Bulgarian split squat 4x5-6/leg, single-leg Romanian deadlift 4x6/leg, single-leg calf raise 4x6-8/leg straight knee + 3x8 bent knee, single-leg hip thrust 3x8/leg, Copenhagen plank 3x20-30 s/side. Load (backpack or dumbbells) so the last rep is hard but clean; 3 s lowering, 2 min rest; add load when every set hits the top of the range.",
+            "title": "Race-pace run (12 km at MP 4:09)",
+            "workout": "Warmup\n- 3km 60-85% LTHR\n\nMarathon pace\n- 12km 4:09/km Pace\n\nCooldown\n- 2km 60-85% LTHR\n\nReplaces the long run with 14 km at MP planned for Jan 10. Start at 4:16 if skiing left the legs tired. HR should settle <=97.5% LTHR; if lap HR passes 99.5% LTHR, ease to 4:16 for the rest and log it. No strength.",
             "estKm": 17
           },
           "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
@@ -2073,50 +2113,10 @@
           "bigPicture": "LT + endurance 3 (specific).",
           "estKm": 17,
           "estMin": {
-            "run": 82,
-            "swim": 0,
-            "strength": 40,
-            "total": 122
-          }
-        },
-        {
-          "date": "2027-01-06",
-          "dayLabel": "Wed Jan 6",
-          "training": {
-            "type": "medium-long",
-            "title": "Medium-long run",
-            "workout": "- 20km 60-85% LTHR\n\nPfitzinger-style medium-long run. One gel at ~45 min to keep the gut trained.",
-            "estKm": 20
-          },
-          "movement": "Bike commute fine at easy effort.",
-          "food": "Normal balanced meals.",
-          "bigPicture": "LT + endurance 3 (specific).",
-          "estKm": 20,
-          "estMin": {
-            "run": 113,
+            "run": 78,
             "swim": 0,
             "strength": 0,
-            "total": 113
-          }
-        },
-        {
-          "date": "2027-01-07",
-          "dayLabel": "Thu Jan 7",
-          "training": {
-            "type": "easy",
-            "title": "Recovery run",
-            "workout": "- 10km 60-79% LTHR\n\n~62 min, stop by 75 min. Slower than feels necessary.\n\nHOME STRENGTH S2, plyo + core (~30 min): pogo hops 4x20, alternate-leg bounds 4x6/leg, split-squat jumps 3x6/leg, lateral line hops 3x10, dead bug 3x12, side plank 3x45 s/side. ~100 contacts, full recovery between sets.",
-            "estKm": 10.0
-          },
-          "movement": "Bike commute fine at easy effort.",
-          "food": "Normal balanced meals.",
-          "bigPicture": "LT + endurance 3 (specific).",
-          "estKm": 10.0,
-          "estMin": {
-            "run": 62,
-            "swim": 0,
-            "strength": 30,
-            "total": 92
+            "total": 78
           }
         },
         {
@@ -2124,39 +2124,39 @@
           "dayLabel": "Fri Jan 8",
           "training": {
             "type": "easy",
-            "title": "Easy run + strides",
-            "workout": "- 13.5km 60-85% LTHR\n\nStrides 6x\n- 20s stride intensity=active\n- 60s walk-back\n\n~80 min, stop by 95 min. Hard ceiling: walk a hill rather than cross it. Strides relaxed, full walk-back recovery.",
-            "estKm": 13.5
+            "title": "Easy run",
+            "workout": "- 12km 60-85% LTHR\n\n~68 min, stop by 80 min. Early morning, no strides.",
+            "estKm": 12.0
           },
-          "movement": "Bike commute fine at easy effort.",
+          "movement": "Easy walking only.",
           "food": "Normal balanced meals.",
           "bigPicture": "LT + endurance 3 (specific).",
-          "estKm": 13.5,
+          "estKm": 12.0,
           "estMin": {
-            "run": 80,
+            "run": 68,
             "swim": 0,
             "strength": 0,
-            "total": 80
+            "total": 68
           }
         },
         {
           "date": "2027-01-09",
           "dayLabel": "Sat Jan 9",
           "training": {
-            "type": "easy",
-            "title": "Recovery run",
-            "workout": "- 7.5km 60-79% LTHR\n\n~46 min, stop by 55 min. Slower than feels necessary.",
-            "estKm": 7.5
+            "type": "rest",
+            "title": "Rest day",
+            "workout": "Rest.",
+            "estKm": null
           },
-          "movement": "Bike commute fine at easy effort.",
+          "movement": "Easy walking only.",
           "food": "Normal balanced meals.",
           "bigPicture": "LT + endurance 3 (specific).",
-          "estKm": 7.5,
+          "estKm": null,
           "estMin": {
-            "run": 46,
+            "run": 0,
             "swim": 0,
             "strength": 0,
-            "total": 46
+            "total": 0
           }
         },
         {
@@ -2164,27 +2164,27 @@
           "dayLabel": "Sun Jan 10",
           "training": {
             "type": "long",
-            "title": "Long run with 14 km at MP",
-            "workout": "- 16km 60-85% LTHR\n\nMarathon pace\n- 14km 4:09/km Pace\n\n- 2km 60-85% LTHR\n\nMP = 2:55:00 race pace, ~5 min of slack under 3:00; the Jan 23 10K or Feb 14 HM checkpoint can move it. HR should settle <=97.5% LTHR; if lap HR passes 99.5% LTHR, ease to sub-3 pace 4:16 for the rest of the segment and log it. Race-intensity gut training: ~70 g carbs/h with the race-day product, each gel with ~150-250 mL water; otherwise drink to thirst. Log GI symptoms 0-10 (Munich: concentrated honey caused GI distress all race). Run the last part of the MP segment on cobbles/uneven paving with some tight turns (Rome km 30-40 reportedly cobbled).",
-            "estKm": 32
+            "title": "Long run (easy)",
+            "workout": "- 24km 60-85% LTHR\n\nEasy, no marathon pace: diving tomorrow. Start early on a flat route, before the heat and wind; carry gels and water. If last night ended late, cut it to 16-18 km.\n\nGut training: ~70 g carbs/h from minute 30, using the fuel-test winner, each gel with ~150-250 mL room-temp water; log GI symptoms 0-10. Otherwise drink to thirst.",
+            "estKm": 24
           },
-          "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
+          "movement": "Easy walking only.",
           "food": "Carb-rich dinner the night before; fuel during the run as described; recovery meal with protein + carbs within ~1h.",
           "bigPicture": "LT + endurance 3 (specific).",
-          "estKm": 32,
+          "estKm": 24,
           "estMin": {
-            "run": 160,
+            "run": 136,
             "swim": 0,
             "strength": 0,
-            "total": 160
+            "total": 136
           }
         }
       ],
       "estHours": {
-        "run": 9.1,
-        "swim": 0.6,
-        "strength": 1.2,
-        "total": 10.8
+        "run": 6.5,
+        "swim": 0.0,
+        "strength": 0.0,
+        "total": 6.5
       }
     },
     {
@@ -2193,8 +2193,8 @@
       "label": "Jan 11–Jan 17",
       "bikeNote": "Bike commuting counts as recovery movement, not training volume -- on quality and long-run days take the U-Bahn.",
       "swimNote": "Swimming optional on rest days only; it does not replace running volume.",
-      "tip": "Recovery week, ~15% down, before the 10K checkpoint week.",
-      "estKm": 84.0,
+      "tip": "~55.5 km. Recovery week, fitted around the dives: no running for 12-24 h after diving, nothing hard for ~24 h.",
+      "estKm": 55.5,
       "days": [
         {
           "date": "2027-01-11",
@@ -2202,12 +2202,12 @@
           "training": {
             "type": "rest",
             "title": "Rest day",
-            "workout": "Rest, or an optional easy swim of 20-30 min if you feel like moving.",
+            "workout": "Boat and diving day. No running.",
             "estKm": null
           },
-          "movement": "Bike both ways fine.",
+          "movement": "Easy walking only.",
           "food": "Normal balanced meals.",
-          "bigPicture": "LT + endurance 4 (recovery): Recovery week, ~15% down, before the 10K checkpoint week.",
+          "bigPicture": "LT + endurance 4 (recovery): ~55.5 km. Recovery week, fitted around the dives: no running for 12-24 h after diving, nothing hard for ~24 h.",
           "estKm": null,
           "estMin": {
             "run": 0,
@@ -2220,52 +2220,32 @@
           "date": "2027-01-12",
           "dayLabel": "Tue Jan 12",
           "training": {
-            "type": "medium-long",
-            "title": "Medium-long run",
-            "workout": "- 16km 60-85% LTHR\n\nPfitzinger-style medium-long run. One gel at ~45 min to keep the gut trained.\n\nHOME STRENGTH, recovery week (~25 min): S1 exercises at 2 sets each, same load as last week. No plyometrics.",
-            "estKm": 16
+            "type": "easy",
+            "title": "Easy run",
+            "workout": "- 12km 60-85% LTHR\n\n~68 min, stop by 80 min. Early, finished ~2 h before the dives. Cut from 16 km because it sits between two dive days: truly easy. No strength this week.",
+            "estKm": 12.0
           },
-          "movement": "Bike commute fine at easy effort.",
+          "movement": "Easy walking only.",
           "food": "Normal balanced meals.",
           "bigPicture": "LT + endurance 4 (recovery) (specific).",
-          "estKm": 16,
+          "estKm": 12.0,
           "estMin": {
-            "run": 90,
+            "run": 68,
             "swim": 0,
-            "strength": 25,
-            "total": 115
+            "strength": 0,
+            "total": 68
           }
         },
         {
           "date": "2027-01-13",
           "dayLabel": "Wed Jan 13",
           "training": {
-            "type": "easy",
-            "title": "Easy run + strides",
-            "workout": "- 12km 60-85% LTHR\n\nStrides 6x\n- 20s stride intensity=active\n- 60s walk-back\n\n~71 min, stop by 85 min. Hard ceiling: walk a hill rather than cross it. Strides relaxed, full walk-back recovery.",
-            "estKm": 12.0
-          },
-          "movement": "Bike commute fine at easy effort.",
-          "food": "Normal balanced meals.",
-          "bigPicture": "LT + endurance 4 (recovery) (specific).",
-          "estKm": 12.0,
-          "estMin": {
-            "run": 71,
-            "swim": 0,
-            "strength": 0,
-            "total": 71
-          }
-        },
-        {
-          "date": "2027-01-14",
-          "dayLabel": "Thu Jan 14",
-          "training": {
             "type": "tempo",
             "title": "Lactate-threshold run (6 km at LT)",
-            "workout": "Warmup\n- 3km 60-85% LTHR\n\nThreshold\n- 6km 95-99% LTHR\n\nCooldown\n- 5km 60-85% LTHR\n\nThreshold pace ~4:30/km (Dec 1 field test; retest in 3-4 weeks); never above 100% LTHR. Pfitzinger-style tempo: steady, not a race; if HR passes 99.5% LTHR, ease 5-10 s/km.",
+            "workout": "Warmup\n- 3km 60-85% LTHR\n\nThreshold\n- 6km 95-99% LTHR\n\nCooldown\n- 5km 60-85% LTHR\n\nThreshold pace ~4:30/km (Dec 1 field test; retest in 3-4 weeks); never above 100% LTHR. Pfitzinger-style tempo: steady, not a race; if HR passes 99.5% LTHR, ease 5-10 s/km.\n\nMoved from Thursday. Run in the late afternoon on a flat route, ~24 h or more after yesterday's dives, not in the morning.",
             "estKm": 14
           },
-          "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
+          "movement": "Easy walking only.",
           "food": "Carbs at the meal before the session; protein + carbs afterwards.",
           "bigPicture": "LT + endurance 4 (recovery) (specific).",
           "estKm": 14,
@@ -2277,15 +2257,35 @@
           }
         },
         {
+          "date": "2027-01-14",
+          "dayLabel": "Thu Jan 14",
+          "training": {
+            "type": "rest",
+            "title": "Rest day",
+            "workout": "Rest.",
+            "estKm": null
+          },
+          "movement": "Easy walking only.",
+          "food": "Normal balanced meals.",
+          "bigPicture": "LT + endurance 4 (recovery) (specific).",
+          "estKm": null,
+          "estMin": {
+            "run": 0,
+            "swim": 0,
+            "strength": 0,
+            "total": 0
+          }
+        },
+        {
           "date": "2027-01-15",
           "dayLabel": "Fri Jan 15",
           "training": {
             "type": "easy",
             "title": "Recovery run",
-            "workout": "- 7.5km 60-79% LTHR\n\n~46 min, stop by 55 min. Slower than feels necessary.",
+            "workout": "- 7.5km 60-79% LTHR\n\n~46 min, stop by 55 min. Before the boat, only once it is light. Very easy, no strides; hot and humid, so drink well before diving.",
             "estKm": 7.5
           },
-          "movement": "Bike commute fine at easy effort.",
+          "movement": "Easy walking only.",
           "food": "Normal balanced meals.",
           "bigPicture": "LT + endurance 4 (recovery) (specific).",
           "estKm": 7.5,
@@ -2300,20 +2300,20 @@
           "date": "2027-01-16",
           "dayLabel": "Sat Jan 16",
           "training": {
-            "type": "easy",
-            "title": "Recovery run",
-            "workout": "- 8.5km 60-79% LTHR\n\n~52 min, stop by 60 min. Slower than feels necessary.",
-            "estKm": 8.5
+            "type": "rest",
+            "title": "Rest day",
+            "workout": "Morning dives. No running afterwards; optional 20 min easy swim.",
+            "estKm": null
           },
-          "movement": "Bike commute fine at easy effort.",
+          "movement": "Easy walking only.",
           "food": "Normal balanced meals.",
           "bigPicture": "LT + endurance 4 (recovery) (specific).",
-          "estKm": 8.5,
+          "estKm": null,
           "estMin": {
-            "run": 52,
+            "run": 0,
             "swim": 0,
             "strength": 0,
-            "total": 52
+            "total": 0
           }
         },
         {
@@ -2322,26 +2322,26 @@
           "training": {
             "type": "long",
             "title": "Long run",
-            "workout": "- 22km 60-85% LTHR\n- 20m 60-88% LTHR\n\nGut training: ~75 g carbs/h from minute 30, using 1:0.8 glucose:fructose gels/drink mix (no honey), each gel with ~150-250 mL room-temp water; log GI symptoms 0-10. Otherwise drink to thirst.",
-            "estKm": 26
+            "workout": "- 22km 60-85% LTHR\n\nEasy only, early but in daylight. If it starts less than 24 h after Saturday's last dive, cut it to 12-15 km (dive-safety advice: no running for 12-24 h after diving).\n\nGut training: ~75 g carbs/h from minute 30, using the fuel-test winner, each gel with ~150-250 mL room-temp water; log GI symptoms 0-10. Otherwise drink to thirst.",
+            "estKm": 22
           },
-          "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
+          "movement": "Easy walking only.",
           "food": "Carb-rich dinner the night before; fuel during the run as described; recovery meal with protein + carbs within ~1h.",
           "bigPicture": "LT + endurance 4 (recovery) (specific).",
-          "estKm": 26,
+          "estKm": 22,
           "estMin": {
-            "run": 147,
+            "run": 125,
             "swim": 0,
             "strength": 0,
-            "total": 147
+            "total": 125
           }
         }
       ],
       "estHours": {
-        "run": 7.9,
+        "run": 5.2,
         "swim": 0.0,
-        "strength": 0.4,
-        "total": 8.3
+        "strength": 0.0,
+        "total": 5.2
       }
     },
     {
@@ -2350,8 +2350,8 @@
       "label": "Jan 18–Jan 24",
       "bikeNote": "Bike commuting counts as recovery movement, not training volume -- on quality and long-run days take the U-Bahn.",
       "swimNote": "Swimming optional on rest days only; it does not replace running volume.",
-      "tip": "Normal-volume tune-up week, Pfitzinger-style: 10K on Saturday, 26 km easy long run on Sunday on tired legs. The 10K replaces a quality session, not the week.",
-      "estKm": 99.0,
+      "tip": "~28 km. Break week: no running Monday to Friday. Don't make it up; the 10K checkpoint moves to Wed Jan 27.",
+      "estKm": 28.0,
       "days": [
         {
           "date": "2027-01-18",
@@ -2359,93 +2359,113 @@
           "training": {
             "type": "swim",
             "title": "Pool session -- easy swim",
-            "workout": "Easy pool session, 30-40 min (~1.5-2 km): relaxed freestyle with a few technique drills, RPE 3, no hard sets. Replaces this day's recovery run; those km moved into the week's other easy runs.",
+            "workout": "Easy swim, 30-40 min, RPE 3, then bodyweight strength (~30 min): split squats, single-leg calf raises, hip thrusts, Copenhagen plank. No running outside today.",
             "estKm": null
           },
-          "movement": "Bike commute fine at easy effort.",
+          "movement": "Easy walking only.",
           "food": "Normal balanced meals.",
-          "bigPicture": "LT + endurance 5 (10K checkpoint): Normal-volume tune-up week, Pfitzinger-style: 10K on Saturday, 26 km easy long run on Sunday on tired legs. The 10K replaces a quality session, not the week.",
+          "bigPicture": "LT + endurance 5 (break): ~28 km. Break week: no running Monday to Friday. Don't make it up; the 10K checkpoint moves to Wed Jan 27.",
           "estKm": null,
           "estMin": {
             "run": 0,
             "swim": 35,
-            "strength": 0,
-            "total": 35
+            "strength": 30,
+            "total": 65
           }
         },
         {
           "date": "2027-01-19",
           "dayLabel": "Tue Jan 19",
           "training": {
-            "type": "tempo",
-            "title": "Lactate-threshold run (7 km at LT)",
-            "workout": "Warmup\n- 3km 60-85% LTHR\n\nThreshold\n- 7km 95-99% LTHR\n\nCooldown\n- 6km 60-85% LTHR\n\nThreshold pace ~4:30/km (Dec 1 field test; retest in 3-4 weeks); never above 100% LTHR. Pfitzinger-style tempo: steady, not a race; if HR passes 99.5% LTHR, ease 5-10 s/km.\n\nHOME STRENGTH S1, max strength (~40 min, after the run): Bulgarian split squat 4x5-6/leg, single-leg Romanian deadlift 4x6/leg, single-leg calf raise 4x6-8/leg straight knee + 3x8 bent knee, single-leg hip thrust 3x8/leg, Copenhagen plank 3x20-30 s/side. Load (backpack or dumbbells) so the last rep is hard but clean; 3 s lowering, 2 min rest; add load when every set hits the top of the range.",
-            "estKm": 16
+            "type": "rest",
+            "title": "Rest day",
+            "workout": "No running planned. Optional 30-40 min of easy loops where it is allowed and safe. Bodyweight strength in the evening if you like.",
+            "estKm": null
           },
-          "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
-          "food": "Carbs at the meal before the session; protein + carbs afterwards.",
-          "bigPicture": "LT + endurance 5 (10K checkpoint) (specific).",
-          "estKm": 16,
+          "movement": "Easy walking only.",
+          "food": "Normal balanced meals.",
+          "bigPicture": "LT + endurance 5 (break) (specific).",
+          "estKm": null,
           "estMin": {
-            "run": 79,
+            "run": 0,
             "swim": 0,
-            "strength": 40,
-            "total": 119
+            "strength": 0,
+            "total": 0
           }
         },
         {
           "date": "2027-01-20",
           "dayLabel": "Wed Jan 20",
           "training": {
-            "type": "medium-long",
-            "title": "Medium-long run",
-            "workout": "- 21km 60-85% LTHR\n\nPfitzinger-style medium-long run. One gel at ~45 min to keep the gut trained.",
-            "estKm": 21
+            "type": "rest",
+            "title": "Rest day",
+            "workout": "No running planned. Optional 30-40 min of easy loops where it is allowed and safe. Mobility and core.",
+            "estKm": null
           },
-          "movement": "Bike commute fine at easy effort.",
+          "movement": "Easy walking only.",
           "food": "Normal balanced meals.",
-          "bigPicture": "LT + endurance 5 (10K checkpoint) (specific).",
-          "estKm": 21,
+          "bigPicture": "LT + endurance 5 (break) (specific).",
+          "estKm": null,
           "estMin": {
-            "run": 119,
+            "run": 0,
             "swim": 0,
             "strength": 0,
-            "total": 119
+            "total": 0
           }
         },
         {
           "date": "2027-01-21",
           "dayLabel": "Thu Jan 21",
           "training": {
-            "type": "easy",
-            "title": "Easy run",
-            "workout": "- 14km 60-85% LTHR\n\n~79 min, stop by 95 min. Hard ceiling: walk a hill rather than cross it.",
-            "estKm": 14.0
+            "type": "rest",
+            "title": "Rest day",
+            "workout": "No running; optional pool swim.",
+            "estKm": null
           },
-          "movement": "Bike commute fine at easy effort.",
+          "movement": "Easy walking only.",
           "food": "Normal balanced meals.",
-          "bigPicture": "LT + endurance 5 (10K checkpoint) (specific).",
-          "estKm": 14.0,
+          "bigPicture": "LT + endurance 5 (break) (specific).",
+          "estKm": null,
           "estMin": {
-            "run": 79,
+            "run": 0,
             "swim": 0,
             "strength": 0,
-            "total": 79
+            "total": 0
           }
         },
         {
           "date": "2027-01-22",
           "dayLabel": "Fri Jan 22",
           "training": {
-            "type": "easy",
-            "title": "Easy run + strides",
-            "workout": "- 6km 60-85% LTHR\n\nStrides 6x\n- 20s stride intensity=active\n- 60s walk-back\n\n~37 min, stop by 45 min. Hard ceiling: walk a hill rather than cross it. Strides relaxed, full walk-back recovery. Pre-race: 4x100 m strides, keep it short",
-            "estKm": 6
+            "type": "rest",
+            "title": "Rest day",
+            "workout": "No running; optional morning swim.",
+            "estKm": null
           },
-          "movement": "Bike commute fine at easy effort.",
+          "movement": "Easy walking only.",
           "food": "Normal balanced meals.",
-          "bigPicture": "LT + endurance 5 (10K checkpoint) (specific).",
-          "estKm": 6,
+          "bigPicture": "LT + endurance 5 (break) (specific).",
+          "estKm": null,
+          "estMin": {
+            "run": 0,
+            "swim": 0,
+            "strength": 0,
+            "total": 0
+          }
+        },
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat Jan 23",
+          "training": {
+            "type": "easy",
+            "title": "Shake-out run",
+            "workout": "- 6km 60-79% LTHR\n\n~37 min, stop by 45 min. Evening shake-out. Very easy: it only loosens you up.",
+            "estKm": 6.0
+          },
+          "movement": "Easy walking only.",
+          "food": "Normal balanced meals.",
+          "bigPicture": "LT + endurance 5 (break) (specific).",
+          "estKm": 6.0,
           "estMin": {
             "run": 37,
             "swim": 0,
@@ -2454,17 +2474,94 @@
           }
         },
         {
-          "date": "2027-01-23",
-          "dayLabel": "Sat Jan 23",
+          "date": "2027-01-24",
+          "dayLabel": "Sun Jan 24",
+          "training": {
+            "type": "long",
+            "title": "Long run",
+            "workout": "- 22km 60-85% LTHR\n\nEarly, on a flat route. Easy: aerobic volume first after the break.\n\nGut training: ~75 g carbs/h from minute 30, using the fuel-test winner, each gel with ~150-250 mL room-temp water; log GI symptoms 0-10. Otherwise drink to thirst.",
+            "estKm": 22
+          },
+          "movement": "Easy walking only.",
+          "food": "Carb-rich dinner the night before; fuel during the run as described; recovery meal with protein + carbs within ~1h.",
+          "bigPicture": "LT + endurance 5 (break) (specific).",
+          "estKm": 22,
+          "estMin": {
+            "run": 125,
+            "swim": 0,
+            "strength": 0,
+            "total": 125
+          }
+        }
+      ],
+      "estHours": {
+        "run": 2.7,
+        "swim": 0.6,
+        "strength": 0.5,
+        "total": 3.8
+      }
+    },
+    {
+      "week": 16,
+      "phase": "specific",
+      "label": "Jan 25–Jan 31",
+      "bikeNote": "Bike commuting counts as recovery movement, not training volume -- on quality and long-run days take the U-Bahn.",
+      "swimNote": "Swimming optional on rest days only; it does not replace running volume.",
+      "tip": "~82 km: a step back up after the break, with the 10K checkpoint on Wednesday. No VO2max intervals this week.",
+      "estKm": 82.0,
+      "days": [
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon Jan 25",
+          "training": {
+            "type": "easy",
+            "title": "Easy run + strides",
+            "workout": "- 10km 60-85% LTHR\n\nStrides 6x\n- 20s stride intensity=active\n- 60s walk-back\n\n~60 min, stop by 70 min. Strides relaxed, full walk-back recovery.",
+            "estKm": 10.0
+          },
+          "movement": "Easy walking only.",
+          "food": "Normal balanced meals.",
+          "bigPicture": "Race prep 1 (10K checkpoint): ~82 km: a step back up after the break, with the 10K checkpoint on Wednesday. No VO2max intervals this week.",
+          "estKm": 10.0,
+          "estMin": {
+            "run": 60,
+            "swim": 0,
+            "strength": 0,
+            "total": 60
+          }
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue Jan 26",
+          "training": {
+            "type": "medium-long",
+            "title": "Medium-long run",
+            "workout": "- 14km 60-85% LTHR\n\nEasy pace only: the 10K is tomorrow.",
+            "estKm": 14
+          },
+          "movement": "Easy walking only.",
+          "food": "Normal balanced meals.",
+          "bigPicture": "Race prep 1 (10K checkpoint) (specific).",
+          "estKm": 14,
+          "estMin": {
+            "run": 79,
+            "swim": 0,
+            "strength": 0,
+            "total": 79
+          }
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed Jan 27",
           "training": {
             "type": "race",
             "title": "10K race / time trial (checkpoint)",
-            "workout": "15' easy + 4 strides -> 10 km all-out -> easy cool-down. GATE: <=38:00 = 2:55 on track; 38:00-39:00 = re-target sub-3 (MP 4:15-4:16); 39:00-40:00 = re-target 3:00-3:05 (MP ~4:20); >40:00 = re-target ~3:08-3:12. Saturday race, so Sunday can still carry the long run.",
+            "workout": "15' easy + 4 strides -> 10 km all-out -> easy cool-down. GATE: <=38:00 = 2:55 on track; 38:00-39:00 = re-target sub-3 (MP 4:15-4:16); 39:00-40:00 = re-target 3:00-3:05 (MP ~4:20); >40:00 = re-target ~3:08-3:12. Early, on a flat measured track. Moved from Jan 23. Only 4 days back from a 6-day break: if the result is borderline, let the Feb 14 half decide.",
             "estKm": 16
           },
-          "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
+          "movement": "Easy walking only.",
           "food": "Carb-rich dinner the night before; fuel during the run as described; recovery meal with protein + carbs within ~1h.",
-          "bigPicture": "LT + endurance 5 (10K checkpoint) (specific).",
+          "bigPicture": "Race prep 1 (10K checkpoint) (specific).",
           "estKm": 16,
           "estMin": {
             "run": 74,
@@ -2474,120 +2571,23 @@
           }
         },
         {
-          "date": "2027-01-24",
-          "dayLabel": "Sun Jan 24",
-          "training": {
-            "type": "long",
-            "title": "Long run",
-            "workout": "- 22km 60-85% LTHR\n- 20m 60-88% LTHR\n\nGut training: ~75 g carbs/h from minute 30, using 1:0.8 glucose:fructose gels/drink mix (no honey), each gel with ~150-250 mL room-temp water; log GI symptoms 0-10. Otherwise drink to thirst.",
-            "estKm": 26
-          },
-          "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
-          "food": "Carb-rich dinner the night before; fuel during the run as described; recovery meal with protein + carbs within ~1h.",
-          "bigPicture": "LT + endurance 5 (10K checkpoint) (specific).",
-          "estKm": 26,
-          "estMin": {
-            "run": 147,
-            "swim": 0,
-            "strength": 0,
-            "total": 147
-          }
-        }
-      ],
-      "estHours": {
-        "run": 8.9,
-        "swim": 0.6,
-        "strength": 0.7,
-        "total": 10.2
-      }
-    },
-    {
-      "week": 16,
-      "phase": "specific",
-      "label": "Jan 25–Jan 31",
-      "bikeNote": "Bike commuting counts as recovery movement, not training volume -- on quality and long-run days take the U-Bahn.",
-      "swimNote": "Swimming optional on rest days only; it does not replace running volume.",
-      "tip": "~104 km. VO2max intervals replace one threshold run in this phase. Longest run of the plan on Sunday: easy, fuelled at race rate.",
-      "estKm": 103.0,
-      "days": [
-        {
-          "date": "2027-01-25",
-          "dayLabel": "Mon Jan 25",
-          "training": {
-            "type": "swim",
-            "title": "Pool session -- easy swim",
-            "workout": "Easy pool session, 30-40 min (~1.5-2 km): relaxed freestyle with a few technique drills, RPE 3, no hard sets. Replaces this day's recovery run; those km moved into the week's other easy runs.",
-            "estKm": null
-          },
-          "movement": "Bike commute fine at easy effort.",
-          "food": "Normal balanced meals.",
-          "bigPicture": "Race prep 1: ~104 km. VO2max intervals replace one threshold run in this phase. Longest run of the plan on Sunday: easy, fuelled at race rate.",
-          "estKm": null,
-          "estMin": {
-            "run": 0,
-            "swim": 35,
-            "strength": 0,
-            "total": 35
-          }
-        },
-        {
-          "date": "2027-01-26",
-          "dayLabel": "Tue Jan 26",
-          "training": {
-            "type": "tempo",
-            "title": "VO2max intervals",
-            "workout": "Warmup\n- 15m 60-85% LTHR\n\nStrides 4x\n- 20s stride intensity=active\n- 60s walk-back\n\nMain set 5x\n- 1200m 3:48/km Pace intensity=active\n- 2m30s jog\n\nCooldown\n- 10m 60-85% LTHR\n\nHard but controlled; equal-ish recoveries.\n\nHOME STRENGTH S1, maintain (~30 min, after the run): Bulgarian split squat 3x4-5/leg heavy, single-leg Romanian deadlift 3x5/leg, single-leg calf raise 3x6/leg heavy. Lower slowly, lift fast; 3 min rest.",
-            "estKm": 14
-          },
-          "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
-          "food": "Carbs at the meal before the session; protein + carbs afterwards.",
-          "bigPicture": "Race prep 1 (specific).",
-          "estKm": 14,
-          "estMin": {
-            "run": 70,
-            "swim": 0,
-            "strength": 30,
-            "total": 100
-          }
-        },
-        {
-          "date": "2027-01-27",
-          "dayLabel": "Wed Jan 27",
-          "training": {
-            "type": "medium-long",
-            "title": "Medium-long run",
-            "workout": "- 21km 60-85% LTHR\n\nPfitzinger-style medium-long run. One gel at ~45 min to keep the gut trained.",
-            "estKm": 21
-          },
-          "movement": "Bike commute fine at easy effort.",
-          "food": "Normal balanced meals.",
-          "bigPicture": "Race prep 1 (specific).",
-          "estKm": 21,
-          "estMin": {
-            "run": 119,
-            "swim": 0,
-            "strength": 0,
-            "total": 119
-          }
-        },
-        {
           "date": "2027-01-28",
           "dayLabel": "Thu Jan 28",
           "training": {
-            "type": "easy",
-            "title": "Recovery run",
-            "workout": "- 10km 60-79% LTHR\n\n~62 min, stop by 75 min. Slower than feels necessary.\n\nHOME STRENGTH S2, short plyo (~20 min): pogo hops 3x20, alternate-leg bounds 3x6/leg, side plank 2x45 s/side. ~60 contacts, quality over quantity.",
-            "estKm": 10.0
+            "type": "rest",
+            "title": "Rest day",
+            "workout": "Rest.",
+            "estKm": null
           },
-          "movement": "Bike commute fine at easy effort.",
+          "movement": "Easy walking only.",
           "food": "Normal balanced meals.",
-          "bigPicture": "Race prep 1 (specific).",
-          "estKm": 10.0,
+          "bigPicture": "Race prep 1 (10K checkpoint) (specific).",
+          "estKm": null,
           "estMin": {
-            "run": 62,
+            "run": 0,
             "swim": 0,
-            "strength": 20,
-            "total": 82
+            "strength": 0,
+            "total": 0
           }
         },
         {
@@ -2595,19 +2595,19 @@
           "dayLabel": "Fri Jan 29",
           "training": {
             "type": "easy",
-            "title": "Easy run + strides",
-            "workout": "- 14km 60-85% LTHR\n\nStrides 6x\n- 20s stride intensity=active\n- 60s walk-back\n\n~82 min, stop by 95 min. Hard ceiling: walk a hill rather than cross it. Strides relaxed, full walk-back recovery.",
-            "estKm": 14.0
+            "title": "Recovery run",
+            "workout": "- 8km 60-79% LTHR\n\n~49 min, stop by 60 min. Slower than feels necessary.",
+            "estKm": 8.0
           },
           "movement": "Bike commute fine at easy effort.",
           "food": "Normal balanced meals.",
-          "bigPicture": "Race prep 1 (specific).",
-          "estKm": 14.0,
+          "bigPicture": "Race prep 1 (10K checkpoint) (specific).",
+          "estKm": 8.0,
           "estMin": {
-            "run": 82,
+            "run": 49,
             "swim": 0,
             "strength": 0,
-            "total": 82
+            "total": 49
           }
         },
         {
@@ -2615,19 +2615,19 @@
           "dayLabel": "Sat Jan 30",
           "training": {
             "type": "easy",
-            "title": "Recovery run",
-            "workout": "- 10km 60-79% LTHR\n\n~62 min, stop by 75 min. Slower than feels necessary.",
+            "title": "Easy run + strides",
+            "workout": "- 10km 60-85% LTHR\n\nStrides 6x\n- 20s stride intensity=active\n- 60s walk-back\n\n~60 min, stop by 70 min. Strides relaxed, full walk-back recovery.",
             "estKm": 10.0
           },
           "movement": "Bike commute fine at easy effort.",
           "food": "Normal balanced meals.",
-          "bigPicture": "Race prep 1 (specific).",
+          "bigPicture": "Race prep 1 (10K checkpoint) (specific).",
           "estKm": 10.0,
           "estMin": {
-            "run": 62,
+            "run": 60,
             "swim": 0,
             "strength": 0,
-            "total": 62
+            "total": 60
           }
         },
         {
@@ -2636,26 +2636,26 @@
           "training": {
             "type": "long",
             "title": "Long run",
-            "workout": "- 30km 60-85% LTHR\n- 20m 60-88% LTHR\n\nGut training: ~80 g carbs/h from minute 30, using 1:0.8 glucose:fructose gels/drink mix (no honey), each gel with ~150-250 mL room-temp water; log GI symptoms 0-10. Otherwise drink to thirst.",
-            "estKm": 34
+            "workout": "- 24km 60-85% LTHR\n\nCut from 34 km: a step back up after the break.\n\nGut training: ~80 g carbs/h from minute 30, using the fuel-test winner, each gel with ~150-250 mL room-temp water; log GI symptoms 0-10. Otherwise drink to thirst.",
+            "estKm": 24
           },
           "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
           "food": "Carb-rich dinner the night before; fuel during the run as described; recovery meal with protein + carbs within ~1h.",
-          "bigPicture": "Race prep 1 (specific).",
-          "estKm": 34,
+          "bigPicture": "Race prep 1 (10K checkpoint) (specific).",
+          "estKm": 24,
           "estMin": {
-            "run": 192,
+            "run": 136,
             "swim": 0,
             "strength": 0,
-            "total": 192
+            "total": 136
           }
         }
       ],
       "estHours": {
-        "run": 9.8,
-        "swim": 0.6,
-        "strength": 0.8,
-        "total": 11.2
+        "run": 7.6,
+        "swim": 0.0,
+        "strength": 0.0,
+        "total": 7.6
       }
     },
     {
@@ -2664,7 +2664,7 @@
       "label": "Feb 1–Feb 7",
       "bikeNote": "Bike commuting counts as recovery movement, not training volume -- on quality and long-run days take the U-Bahn.",
       "swimNote": "Swimming optional on rest days only; it does not replace running volume.",
-      "tip": "Peak week, ~110 km (Pfitzinger 18/70 peaks at ~113 km). Monday stays a recovery run to fit the volume; add an easy 20-30 min swim later that day if you like. The 19 km at 4:09 inside a 30 km run is the hardest session of the block.",
+      "tip": "Peak week, ~110 km (Pfitzinger 18/70 peaks at ~113 km). Monday stays a recovery run to fit the volume; add an easy 20-30 min swim later that day if you like. The 19 km at 4:09 inside a 30 km run is the hardest session of the block. Run it as written only if last week felt normal; otherwise repeat ~95 km.",
       "estKm": 109.5,
       "days": [
         {
@@ -2678,7 +2678,7 @@
           },
           "movement": "Bike commute fine at easy effort.",
           "food": "Normal balanced meals.",
-          "bigPicture": "Race prep 2 (peak): Peak week, ~110 km (Pfitzinger 18/70 peaks at ~113 km). Monday stays a recovery run to fit the volume; add an easy 20-30 min swim later that day if you like. The 19 km at 4:09 inside a 30 km run is the hardest session of the block.",
+          "bigPicture": "Race prep 2 (peak): Peak week, ~110 km (Pfitzinger 18/70 peaks at ~113 km). Monday stays a recovery run to fit the volume; add an easy 20-30 min swim later that day if you like. The 19 km at 4:09 inside a 30 km run is the hardest session of the block. Run it as written only if last week felt normal; otherwise repeat ~95 km.",
           "estKm": 9.5,
           "estMin": {
             "run": 59,
@@ -2793,7 +2793,7 @@
           "training": {
             "type": "long",
             "title": "Long run with 19 km at MP",
-            "workout": "- 9km 60-85% LTHR\n\nMarathon pace\n- 19km 4:09/km Pace\n\n- 2km 60-85% LTHR\n\nMP = 2:55:00 race pace, ~5 min of slack under 3:00; the Jan 23 10K or Feb 14 HM checkpoint can move it. HR should settle <=97.5% LTHR; if lap HR passes 99.5% LTHR, ease to sub-3 pace 4:16 for the rest of the segment and log it. Race-intensity gut training: ~85 g carbs/h with the race-day product, each gel with ~150-250 mL water; otherwise drink to thirst. Log GI symptoms 0-10 (Munich: concentrated honey caused GI distress all race). Run the last part of the MP segment on cobbles/uneven paving with some tight turns (Rome km 30-40 reportedly cobbled).",
+            "workout": "- 9km 60-85% LTHR\n\nMarathon pace\n- 19km 4:09/km Pace\n\n- 2km 60-85% LTHR\n\nMP = 2:55:00 race pace, ~5 min of slack under 3:00; the Jan 27 10K or Feb 14 HM checkpoint can move it. HR should settle <=97.5% LTHR; if lap HR passes 99.5% LTHR, ease to sub-3 pace 4:16 for the rest of the segment and log it. Race-intensity gut training: ~85 g carbs/h with the race-day product, each gel with ~150-250 mL water; otherwise drink to thirst. Log GI symptoms 0-10 (Munich: concentrated honey caused GI distress all race). Run the last part of the MP segment on cobbles/uneven paving with some tight turns (Rome km 30-40 reportedly cobbled).",
             "estKm": 30
           },
           "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
@@ -3107,7 +3107,7 @@
           "training": {
             "type": "long",
             "title": "Long run with 16 km at MP",
-            "workout": "- 14km 60-85% LTHR\n\nMarathon pace\n- 16km 4:09/km Pace\n\n- 2km 60-85% LTHR\n\nMP = 2:55:00 race pace, ~5 min of slack under 3:00; the Jan 23 10K or Feb 14 HM checkpoint can move it. HR should settle <=97.5% LTHR; if lap HR passes 99.5% LTHR, ease to sub-3 pace 4:16 for the rest of the segment and log it. Race-intensity gut training: ~90 g carbs/h with the race-day product, each gel with ~150-250 mL water; otherwise drink to thirst. Log GI symptoms 0-10 (Munich: concentrated honey caused GI distress all race). Run the last part of the MP segment on cobbles/uneven paving with some tight turns (Rome km 30-40 reportedly cobbled). Final dress rehearsal: race shoes, race breakfast, race fuel, cobbles at the end.",
+            "workout": "- 14km 60-85% LTHR\n\nMarathon pace\n- 16km 4:09/km Pace\n\n- 2km 60-85% LTHR\n\nMP = 2:55:00 race pace, ~5 min of slack under 3:00; the Jan 27 10K or Feb 14 HM checkpoint can move it. HR should settle <=97.5% LTHR; if lap HR passes 99.5% LTHR, ease to sub-3 pace 4:16 for the rest of the segment and log it. Race-intensity gut training: ~90 g carbs/h with the race-day product, each gel with ~150-250 mL water; otherwise drink to thirst. Log GI symptoms 0-10 (Munich: concentrated honey caused GI distress all race). Run the last part of the MP segment on cobbles/uneven paving with some tight turns (Rome km 30-40 reportedly cobbled). Final dress rehearsal: race shoes, race breakfast, race fuel, cobbles at the end.",
             "estKm": 32
           },
           "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
@@ -3321,7 +3321,7 @@
           "training": {
             "type": "tempo",
             "title": "Marathon-pace session",
-            "workout": "Warmup\n- 15m 60-85% LTHR\n\nMarathon pace\n- 8km 4:09/km Pace\n\nCooldown\n- 10m 60-85% LTHR\n\nMP = 2:55:00 race pace, ~5 min of slack under 3:00; the Jan 23 10K or Feb 14 HM checkpoint can move it. Record lap-avg HR per km -- the trend of HR at MP is the key fitness signal of this block. Take one gel (~25-30 g) after the first MP block to train the gut at race intensity.\n\nHOME STRENGTH, taper (~20 min): split squat 2x5/leg and single-leg calf raise 2x8/leg at moderate load, pogo hops 2x15. Last strength session before Rome.",
+            "workout": "Warmup\n- 15m 60-85% LTHR\n\nMarathon pace\n- 8km 4:09/km Pace\n\nCooldown\n- 10m 60-85% LTHR\n\nMP = 2:55:00 race pace, ~5 min of slack under 3:00; the Jan 27 10K or Feb 14 HM checkpoint can move it. Record lap-avg HR per km -- the trend of HR at MP is the key fitness signal of this block. Take one gel (~25-30 g) after the first MP block to train the gut at race intensity.\n\nHOME STRENGTH, taper (~20 min): split squat 2x5/leg and single-leg calf raise 2x8/leg at moderate load, pogo hops 2x15. Last strength session before Rome.",
             "estKm": 14
           },
           "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
@@ -3478,7 +3478,7 @@
           "training": {
             "type": "tempo",
             "title": "Marathon-pace session",
-            "workout": "Warmup\n- 15m 60-85% LTHR\n\nMarathon pace 3x\n- 2km 4:09/km Pace\n- 2m jog\n\nCooldown\n- 10m 60-85% LTHR\n\nMP = 2:55:00 race pace, ~5 min of slack under 3:00; the Jan 23 10K or Feb 14 HM checkpoint can move it. Record lap-avg HR per km -- the trend of HR at MP is the key fitness signal of this block. Take one gel (~25-30 g) after the first MP block to train the gut at race intensity.",
+            "workout": "Warmup\n- 15m 60-85% LTHR\n\nMarathon pace 3x\n- 2km 4:09/km Pace\n- 2m jog\n\nCooldown\n- 10m 60-85% LTHR\n\nMP = 2:55:00 race pace, ~5 min of slack under 3:00; the Jan 27 10K or Feb 14 HM checkpoint can move it. Record lap-avg HR per km -- the trend of HR at MP is the key fitness signal of this block. Take one gel (~25-30 g) after the first MP block to train the gut at race intensity.",
             "estKm": 11
           },
           "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
