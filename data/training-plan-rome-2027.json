@@ -89,12 +89,12 @@
       },
       {
         "week": 12,
-        "date": "2026-12-31",
+        "date": "2026-12-30",
         "strategy": "A"
       }
     ],
     "record": "Upper-GI 0-10, lower-GI 0-10, stops, able to drink in last 20 min, temperature. Same pre-run meal and timing each time.",
-    "decision": "After the Dec 31 run: pick the strategy with the lowest mean (upper + lower) GI score; tie -> simpler/cheaper. It becomes the race fuel for all specific-block long runs, MP sessions, the HM and Rome. If every strategy averages >=3 or GI stops recur, see a sports dietitian/GP (e.g. fructose malabsorption breath test) before raising the carb target further.",
+    "decision": "After the Dec 30 run: pick the strategy with the lowest mean (upper + lower) GI score; tie -> simpler/cheaper. It becomes the race fuel for all specific-block long runs, MP sessions, the HM and Rome. If every strategy averages >=3 or GI stops recur, see a sports dietitian/GP (e.g. fructose malabsorption breath test) before raising the carb target further.",
     "caveats": "n-of-1 with 2 runs per arm: good enough to spot a clear winner, not to separate small differences. Week 6's test C comes right after two days ill and is shortened to ~85 min, and week 7's test D is a Friday run after a night bus; week 11 is Christmas week; note anything unusual eaten the day before."
   },
   "gates": [
@@ -1879,8 +1879,8 @@
       "label": "Dec 28–Jan 3",
       "bikeNote": "Bike commuting counts as recovery movement, not training volume -- on quality and long-run days take the U-Bahn.",
       "swimNote": "Swimming optional on rest days only; it does not replace running volume.",
-      "tip": "~76 km, trimmed to fit the week. The long run (fuel test A) is Thursday Dec 31: the session to protect. Pick the winning fuel afterwards.",
-      "estKm": 76.0,
+      "tip": "~54 km. The long run was done Wednesday Dec 30, a day early; Thursday to Saturday are rest. Sunday: light skiing, easy 8 km, gym if you can. Don't make up the dropped km.",
+      "estKm": 54.0,
       "days": [
         {
           "date": "2026-12-28",
@@ -1893,7 +1893,7 @@
           },
           "movement": "Bike commute fine at easy effort.",
           "food": "Normal balanced meals.",
-          "bigPicture": "LT + endurance 2: ~76 km, trimmed to fit the week. The long run (fuel test A) is Thursday Dec 31: the session to protect. Pick the winning fuel afterwards.",
+          "bigPicture": "LT + endurance 2: ~54 km. The long run was done Wednesday Dec 30, a day early; Thursday to Saturday are rest. Sunday: light skiing, easy 8 km, gym if you can. Don't make up the dropped km.",
           "estKm": null,
           "estMin": {
             "run": 0,
@@ -1926,29 +1926,9 @@
           "date": "2026-12-30",
           "dayLabel": "Wed Dec 30",
           "training": {
-            "type": "easy",
-            "title": "Easy run",
-            "workout": "- 12km 60-85% LTHR\n\n~68 min, stop by 80 min. Hard ceiling: walk a hill rather than cross it. Tomorrow is the long run.",
-            "estKm": 12.0
-          },
-          "movement": "Bike commute fine at easy effort.",
-          "food": "Normal balanced meals.",
-          "bigPicture": "LT + endurance 2 (specific).",
-          "estKm": 12.0,
-          "estMin": {
-            "run": 68,
-            "swim": 0,
-            "strength": 0,
-            "total": 68
-          }
-        },
-        {
-          "date": "2026-12-31",
-          "dayLabel": "Thu Dec 31",
-          "training": {
             "type": "long",
             "title": "Long run, progression finish (fuel test A)",
-            "workout": "- 24km 60-85% LTHR\n\nProgression\n- 6km 60-96% LTHR\n\nProgress towards ~4:30/km over the last part. Steady progression, not a surge. FUEL TEST A (commercial gels): ~65 g carbs/h from minute 30 as 1:0.8 glucose:fructose gels, one every 20-25 min, each with 150-200 mL room-temp water. Same pre-run meal and timing as the other test runs. After the run, log in the journal: upper-GI score 0-10 (nausea, burping, reflux), lower-GI score 0-10 (urgency, cramps), any stops, whether you could still drink in the last 20 min, and temperature. Otherwise drink to thirst.\n\nMoved from Sunday Jan 3. Run it in the morning. Last really long run for several weeks: if the legs are heavy, skip the progression and keep the km easy.",
+            "workout": "- 24km 60-85% LTHR\n\nProgression\n- 6km 60-96% LTHR\n\nProgress towards ~4:30/km over the last part. Steady progression, not a surge. FUEL TEST A (commercial gels): ~65 g carbs/h from minute 30 as 1:0.8 glucose:fructose gels, one every 20-25 min, each with 150-200 mL room-temp water. Same pre-run meal and timing as the other test runs. After the run, log in the journal: upper-GI score 0-10 (nausea, burping, reflux), lower-GI score 0-10 (urgency, cramps), any stops, whether you could still drink in the last 20 min, and temperature. Otherwise drink to thirst.\n\nMoved from Thursday Dec 31, in place of the easy 12 km. Last really long run for several weeks.",
             "estKm": 30
           },
           "movement": "U-Bahn or easy bike only -- protect the legs for the session.",
@@ -1963,6 +1943,26 @@
           }
         },
         {
+          "date": "2026-12-31",
+          "dayLabel": "Thu Dec 31",
+          "training": {
+            "type": "rest",
+            "title": "Rest day",
+            "workout": "The long run was done on Wednesday Dec 30. Rest: 33.75 km with 550 m of climbing needs it.",
+            "estKm": null
+          },
+          "movement": "Easy walking only.",
+          "food": "Normal balanced meals.",
+          "bigPicture": "LT + endurance 2 (specific).",
+          "estKm": null,
+          "estMin": {
+            "run": 0,
+            "swim": 0,
+            "strength": 0,
+            "total": 0
+          }
+        },
+        {
           "date": "2027-01-01",
           "dayLabel": "Fri Jan 1",
           "training": {
@@ -1971,7 +1971,7 @@
             "workout": "New Year's Day.",
             "estKm": null
           },
-          "movement": "Bike both ways fine.",
+          "movement": "Easy walking only.",
           "food": "Normal balanced meals.",
           "bigPicture": "LT + endurance 2 (specific).",
           "estKm": null,
@@ -1986,20 +1986,20 @@
           "date": "2027-01-02",
           "dayLabel": "Sat Jan 2",
           "training": {
-            "type": "easy",
-            "title": "Easy run",
-            "workout": "- 10km 60-85% LTHR\n\n~57 min, stop by 70 min. Morning, no strides.",
-            "estKm": 10.0
+            "type": "rest",
+            "title": "Rest day",
+            "workout": "Third rest day after the long run, before the ski days. The easy 10 km is dropped, not moved.",
+            "estKm": null
           },
           "movement": "Easy walking only.",
           "food": "Normal balanced meals.",
           "bigPicture": "LT + endurance 2 (specific).",
-          "estKm": 10.0,
+          "estKm": null,
           "estMin": {
-            "run": 57,
+            "run": 0,
             "swim": 0,
             "strength": 0,
-            "total": 57
+            "total": 0
           }
         },
         {
@@ -2007,8 +2007,8 @@
           "dayLabel": "Sun Jan 3",
           "training": {
             "type": "easy",
-            "title": "Easy run (after light skiing)",
-            "workout": "- 8km 60-85% LTHR\n\n~45 min, stop by 55 min. Altitude and tired legs make this slower than usual: go by heart rate, not pace. Eat and change into dry clothes after skiing, run 60-90 min later and be done by about 16:30, before wet paths freeze. First 10 min very easy; if the quads hurt downhill, stop at 5 km. Icy paths: use a treadmill. No strength.",
+            "title": "Easy run + optional gym (after light skiing)",
+            "workout": "- 8km 60-85% LTHR\n\n~45 min, stop by 55 min. Eat and change into dry clothes after skiing, start 60-90 min later. First 10 min very easy; if the quads hurt downhill or on the stairs, stop at 5 km. Altitude and tired legs make this slower than usual: go by heart rate, not pace.\n\nIF YOU GO TO THE GYM: run on the treadmill, then strength (~25 min), 2 sets each: Bulgarian split squat 2x5-6/leg, single-leg Romanian deadlift 2x6/leg, single-leg calf raise 2x6-8/leg, single-leg hip thrust 2x8/leg, Copenhagen plank 2x20 s/side. Leave 2-3 reps in reserve and don't chase a new load: you ski again Monday and Tuesday. Skip the split squats if skiing left the quads sore. No plyometrics. If time is short, keep the strength and cut the run to 5 km.\n\nNO GYM: run outside, done by about 16:30, before wet paths freeze. No strength; don't move the gym session to Monday-Wednesday, Thursday is the marathon-pace run.",
             "estKm": 8.0
           },
           "movement": "Light skiing only: easy slopes, done by 13:00-14:00.",
@@ -2018,16 +2018,16 @@
           "estMin": {
             "run": 45,
             "swim": 0,
-            "strength": 0,
-            "total": 45
+            "strength": 25,
+            "total": 70
           }
         }
       ],
       "estHours": {
-        "run": 6.8,
+        "run": 4.8,
         "swim": 0.6,
-        "strength": 0.7,
-        "total": 8.1
+        "strength": 1.1,
+        "total": 6.4
       }
     },
     {
