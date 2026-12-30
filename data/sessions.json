@@ -1,6 +1,6 @@
 {
   "source": "intervals.icu",
-  "syncedAt": "2026-12-29T21:47:12+01:00",
+  "syncedAt": "2026-12-30T21:47:21+01:00",
   "days": [
     {
       "date": "2026-10-12",
@@ -2414,6 +2414,14 @@
       "summary": "Planned 3 km warm-up, 8 km at 162-169 bpm (95-99% LTHR, LT 171, about 4:30 /km) and 5 km cooldown, then ~40 min of home strength. Done in the morning: 14.01 km in 1:06:08, average 155 bpm, max 175. The 8 km block (km 4-11) took 34:09, about 4:16 /km, with laps at 158-169 bpm until the last km at 173. The cooldown was 3 km instead of 5, at 150-152 bpm. No strength session recorded, only a 5.39 km afternoon walk.",
       "activity": {"intervalsId": "i229311768", "sport": "Run", "distanceKm": 14.01, "movingSec": 3968, "avgHr": 155, "maxHr": 175, "laps": [{"km": 1, "sec": 308, "hr": 122}, {"km": 1, "sec": 314, "hr": 135}, {"km": 1, "sec": 343, "hr": 142}, {"km": 1, "sec": 235, "hr": 158}, {"km": 1, "sec": 245, "hr": 165}, {"km": 1, "sec": 256, "hr": 168}, {"km": 1, "sec": 264, "hr": 166}, {"km": 1, "sec": 262, "hr": 169}, {"km": 1, "sec": 259, "hr": 164}, {"km": 1, "sec": 259, "hr": 169}, {"km": 1, "sec": 269, "hr": 173}, {"km": 1, "sec": 307, "hr": 151}, {"km": 1, "sec": 305, "hr": 150}, {"km": 1, "sec": 340, "hr": 152}]},
       "learn": ["The 8 km averaged 4:16 /km against 4:32 on 23 Dec, at about the same HR (166-167 bpm). One run is not a new threshold pace, but the field test retest is due: do it before changing the 4:30 target.", "Km 4 went out at 3:55 and km 11 read 173 bpm at 4:29 /km, above LT (171), as on 23 Dec. Open the block closer to 4:30 and ease 5-10 s/km when a lap shows 170.", "The cooldown ran 5:05-5:40 /km at 150-152 bpm, over its 145 cap. Keep tomorrow's 12 km at or under 145 bpm, walking hills if needed: Thursday's 30 km is the session to protect."]
+    },
+    {
+      "date": "2026-12-30",
+      "status": "over",
+      "headline": "33.75 km instead of an easy 12",
+      "summary": "Planned an easy 12 km at 60-85% LTHR (cap 145 bpm at LT 171), ~68 min, the day before the 30 km long run. Done from 11:01: 33.75 km in 3:28:03 of moving time at about 6:10 /km, average 138 bpm, max 169. The distance and the faster finish look like Thursday's long run done a day early. Against today's cap, km 8 (150) and km 21 (158) went over, and so did km 26-33 at 150-158.",
+      "activity": {"intervalsId": "i229936723", "sport": "Run", "distanceKm": 33.75, "movingSec": 12483, "avgHr": 138, "maxHr": 169, "laps": [{"km": 1, "sec": 416, "hr": 113}, {"km": 1, "sec": 365, "hr": 129}, {"km": 1, "sec": 384, "hr": 129}, {"km": 1, "sec": 386, "hr": 132}, {"km": 1, "sec": 390, "hr": 133}, {"km": 1, "sec": 456, "hr": 143}, {"km": 1, "sec": 411, "hr": 143}, {"km": 1, "sec": 366, "hr": 150}, {"km": 1, "sec": 456, "hr": 145}, {"km": 1, "sec": 478, "hr": 135}, {"km": 1, "sec": 393, "hr": 137}, {"km": 1, "sec": 408, "hr": 132}, {"km": 1, "sec": 406, "hr": 141}, {"km": 1, "sec": 380, "hr": 137}, {"km": 1, "sec": 477, "hr": 142}, {"km": 1, "sec": 781, "hr": 109}, {"km": 1, "sec": 426, "hr": 131}, {"km": 1, "sec": 357, "hr": 134}, {"km": 1, "sec": 336, "hr": 134}, {"km": 1, "sec": 456, "hr": 134}, {"km": 1, "sec": 336, "hr": 158}, {"km": 1, "sec": 353, "hr": 141}, {"km": 1, "sec": 316, "hr": 139}, {"km": 1, "sec": 375, "hr": 138}, {"km": 1, "sec": 472, "hr": 133}, {"km": 1, "sec": 288, "hr": 152}, {"km": 1, "sec": 280, "hr": 153}, {"km": 1, "sec": 288, "hr": 150}, {"km": 1, "sec": 275, "hr": 153}, {"km": 1, "sec": 306, "hr": 156}, {"km": 1, "sec": 276, "hr": 153}, {"km": 1, "sec": 389, "hr": 152}, {"km": 1, "sec": 229, "hr": 158}, {"km": 0.75, "sec": 616, "hr": 134}]},
+      "learn": ["If this was Thursday's 30 km long run, don't run it again tomorrow: 33.75 km is already 3.75 km past it, the day after the threshold run. Rest, or keep it very short and easy.", "Km 26-31 averaged about 4:46 /km at 150-156 bpm, inside the 164 bpm limit (96% LTHR) of Thursday's progression. Km 33 then jumped to 3:49 /km at 158: the plan asked for a steady progression towards 4:30, not a surge.", "If you used the gels, log fuel test A in the journal while it is fresh: upper and lower GI 0-10, any stops, whether you could still drink in the last 20 min, and the temperature."]
     }
   ]
 }
