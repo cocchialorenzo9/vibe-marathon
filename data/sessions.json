@@ -1,6 +1,6 @@
 {
   "source": "intervals.icu",
-  "syncedAt": "2026-12-30T21:47:21+01:00",
+  "syncedAt": "2027-01-01T21:47:26+01:00",
   "days": [
     {
       "date": "2026-10-12",
@@ -2417,11 +2417,27 @@
     },
     {
       "date": "2026-12-30",
-      "status": "over",
-      "headline": "33.75 km instead of an easy 12",
-      "summary": "Planned an easy 12 km at 60-85% LTHR (cap 145 bpm at LT 171), ~68 min, the day before the 30 km long run. Done from 11:01: 33.75 km in 3:28:03 of moving time at about 6:10 /km, average 138 bpm, max 169. The distance and the faster finish look like Thursday's long run done a day early. Against today's cap, km 8 (150) and km 21 (158) went over, and so did km 26-33 at 150-158.",
+      "status": "extra",
+      "movedFrom": "2026-12-31",
+      "headline": "Thursday's long run, a day early",
+      "summary": "Planned an easy 12 km, but Thursday's 30 km long run was done here instead: 33.75 km in 3:28:03 of moving time at about 6:10 /km, average 138 bpm, max 169. The plan was 24 km at 60-85% LTHR (cap 145 bpm at LT 171), then 6 km up to 96% (164 bpm): in the first 24 km only km 8 (150) and km 21 (158) went over the cap, and the faster km 26-33 sat at 150-158, inside the progression's limit. The easy 12 km was not run.",
       "activity": {"intervalsId": "i229936723", "sport": "Run", "distanceKm": 33.75, "movingSec": 12483, "avgHr": 138, "maxHr": 169, "laps": [{"km": 1, "sec": 416, "hr": 113}, {"km": 1, "sec": 365, "hr": 129}, {"km": 1, "sec": 384, "hr": 129}, {"km": 1, "sec": 386, "hr": 132}, {"km": 1, "sec": 390, "hr": 133}, {"km": 1, "sec": 456, "hr": 143}, {"km": 1, "sec": 411, "hr": 143}, {"km": 1, "sec": 366, "hr": 150}, {"km": 1, "sec": 456, "hr": 145}, {"km": 1, "sec": 478, "hr": 135}, {"km": 1, "sec": 393, "hr": 137}, {"km": 1, "sec": 408, "hr": 132}, {"km": 1, "sec": 406, "hr": 141}, {"km": 1, "sec": 380, "hr": 137}, {"km": 1, "sec": 477, "hr": 142}, {"km": 1, "sec": 781, "hr": 109}, {"km": 1, "sec": 426, "hr": 131}, {"km": 1, "sec": 357, "hr": 134}, {"km": 1, "sec": 336, "hr": 134}, {"km": 1, "sec": 456, "hr": 134}, {"km": 1, "sec": 336, "hr": 158}, {"km": 1, "sec": 353, "hr": 141}, {"km": 1, "sec": 316, "hr": 139}, {"km": 1, "sec": 375, "hr": 138}, {"km": 1, "sec": 472, "hr": 133}, {"km": 1, "sec": 288, "hr": 152}, {"km": 1, "sec": 280, "hr": 153}, {"km": 1, "sec": 288, "hr": 150}, {"km": 1, "sec": 275, "hr": 153}, {"km": 1, "sec": 306, "hr": 156}, {"km": 1, "sec": 276, "hr": 153}, {"km": 1, "sec": 389, "hr": 152}, {"km": 1, "sec": 229, "hr": 158}, {"km": 0.75, "sec": 616, "hr": 134}]},
-      "learn": ["If this was Thursday's 30 km long run, don't run it again tomorrow: 33.75 km is already 3.75 km past it, the day after the threshold run. Rest, or keep it very short and easy.", "Km 26-31 averaged about 4:46 /km at 150-156 bpm, inside the 164 bpm limit (96% LTHR) of Thursday's progression. Km 33 then jumped to 3:49 /km at 158: the plan asked for a steady progression towards 4:30, not a surge.", "If you used the gels, log fuel test A in the journal while it is fresh: upper and lower GI 0-10, any stops, whether you could still drink in the last 20 min, and the temperature."]
+      "learn": ["The long run came the day after the threshold run and was 3.75 km longer than planned: with Tuesday's 14.01 km that is 47.76 km in two days. Next time keep the easy day between them.", "Km 26-31 averaged about 4:46 /km at 150-156 bpm, inside the 164 bpm limit (96% LTHR) of the progression. Km 33 then jumped to 3:49 /km at 158: the plan asked for a steady progression towards 4:30, not a surge.", "If you used the gels, log fuel test A in the journal while it is fresh: upper and lower GI 0-10, any stops, whether you could still drink in the last 20 min, and the temperature."]
+    },
+    {
+      "date": "2026-12-31",
+      "status": "moved",
+      "movedTo": "2026-12-30",
+      "headline": "Long run done on Wednesday",
+      "summary": "Planned a 30 km long run with a progression finish (fuel test A). Nothing was recorded on Thursday; the long run was done the day before, on Wednesday 30 Dec (33.75 km).",
+      "learn": ["Nothing to make up: Wednesday's 33.75 km covers the 30 km planned here, and a day off right after it helps you absorb it."]
+    },
+    {
+      "date": "2027-01-01",
+      "status": "rest",
+      "headline": "Rest day, second in a row",
+      "summary": "Planned full rest day (New Year's Day). Nothing recorded in Intervals.icu.",
+      "learn": ["That is two days without a run after Wednesday's 33.75 km. Saturday is an easy 10 km, ~57 min, with a cap of 145 bpm (85% of LT 171): Wednesday's km 2-5 ran 6:05-6:30 /km at 129-133 bpm, so start around there and let HR set the pace."]
     }
   ]
 }
